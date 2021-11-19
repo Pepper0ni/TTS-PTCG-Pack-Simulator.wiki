@@ -2,6 +2,10 @@ The box can be expanded to add new sets as they are added to the API. you do thi
 
 - setName: The name of the set. This much match the name of the set in the API's data so it can find it. Check the name of sets on their [data github](https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/sets/en.json)
 - size: The size of the set. This is optional and defaults to 300. Entering this ensures that the parallel API searches are as efficient as they can be, but this should be left undeclared for sets likely to expand in future (such as the latest gen's promos)
+- unordered: Optional. If for whatever reason the default sort of the cards returned does not match the numerical order of the pack, set this to true to force a sort.
+- subSet: If a pack needs to call more than 1 set, you can add a subSet. A subSet is a second set which is added to the end of the main set before caching. subSet is a table with 2 entries.
+    - setName: The name of the subSet
+    - size: Optional. The size of the subSet
 - custom: Data for the appearance of the box. Is a table with the following entries.
     - mesh: the mesh of the box. Note that several common Meshes are declared as constants at the top of the script.
     - diffuse: The texture of the box.
@@ -19,9 +23,11 @@ The box can be expanded to add new sets as they are added to the API. you do thi
 
 ## Practical Set adding guide.
 - Copy another sets table and change the name, diffuse and pack art to that of the new set. Remove the size for now.
+- if you need to add a subSet, do so, but to not define size. 
 - Update the box script and navigate to the new set, then get the whole set to ensure the name works correctly
 - Set the size to the size of the spawned deck
-- Get the [rarity getter](https://github.com/Pepper0ni/TTS-PTCG-rarity-getter) and enter the name of the set into then, then use it. A list of cards in each rarity should soon appear in your notes. Copy it elsewhere for later.
+- If the deck is out of order, set unsorted to true.
+- Get the [rarity getter](https://github.com/Pepper0ni/TTS-PTCG-rarity-getter) and enter the name of the set into then, then use it. A list of cards in each rarity should soon appear in your notes. Copy it elsewhere for later. If you have a subSet, you'll have to run it seperatly and add the number of cards in the main set to all the returned numbers.
 - Populate the slots with the cards of the correct rarity. for simple rarities you may be able to just copy the whole table but there are often several rarities within "ultra rare" at minimum, and energies of often listed as common. You do not need to declare a size as this does not use ranges (ranges do not make the code more efficient, they are for the coders benefit). You may have to reorder, add or delete slots in some cases.
 - Research the pack's pull rates and card order, changing, adding and removing pullRates and the order and num in slots as required. **Remember that each pullRate run adds the card it generates.**
 - Populate the reverse slot. The reverse slot is **usually** the commons, uncommons, rares and rare holos only. Sometimes other rarities may appear in the reverse slot as an abnormal rate, in which case create a pullRate to handle it.
