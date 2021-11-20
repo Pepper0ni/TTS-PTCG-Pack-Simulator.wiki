@@ -2,7 +2,7 @@ The box can be expanded to add new sets as they are added to the API. you do thi
 
 - setName: The name of the set. This much match the name of the set in the API's data so it can find it. Check the name of sets on their [data github](https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/sets/en.json)
 - size: The size of the set. This is optional and defaults to 300. Entering this ensures that the parallel API searches are as efficient as they can be, but this should be left undeclared for sets likely to expand in future (such as the latest gen's promos)
-- unordered: Optional. If for whatever reason the default sort of the cards returned does not match the numerical order of the pack, set this to true to force a sort.
+- unordered: Optional. If for whatever reason the sort of the cards returned is prolematic, set this to true to use a different sort
 - subSet: If a pack needs to call more than 1 set, you can add a subSet. A subSet is a second set which is added to the end of the main set before caching. subSet is a table with 2 entries.
     - setName: The name of the subSet
     - size: Optional. The size of the subSet
