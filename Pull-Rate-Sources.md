@@ -1,0 +1,41 @@
+Be sure to also check the Pack Rarity Calculations doc for some of my own research.
+
+###Gens 1-6
+https://www.flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg _Credit thecardpletionist_
+https://www.flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two _Credit thecardpletionist_
+
+###Gens 1-5
+https://www.pokebeach.com/forums/threads/card-ratios.81556/ _Credit cataha_
+https://pokegym.net/community/index.php?threads/pokemon-card-pull-ratios.161139/ _Credit flygon_frank_66_
+
+###Gen 3
+https://efour.proboards.com/thread/22188/guide-early-series-pull-rates _Credit Zorloth_
+
+###Gens 6-8
+https://efour.proboards.com/thread/16380/pull-rates-modern-sets _Credit burpies_
+https://cardzard.com/blogs/news _Credit Cardzard_
+
+###Gen 8
+Fusion Strike:
+https://twitter.com/PokeTCGiveaways/status/1459331907980824580/photo/1 _Credit Pokemon Giveaways_
+https://www.dropbox.com/s/42torcyaknr3j40/Fusion%20Strike%20Weighted%20Average%20Value%20-%20Booster%20Pack%20-%20Reddit.xlsx?dl=0 _Credit ???_
+https://www.reddit.com/r/PokemonTCG/comments/qnvvvo/fusion_strikes_pull_rate_data_3000_packs/ _Credit TheGameCapital_
+
+Celebrations:
+https://i.redd.it/r7ci19x45zy71.jpg _Credit Cardzard_
+https://www.reddit.com/r/PokemonTCG/comments/qghn3l/celebrations_pull_rates_analyzed/ _Credit DannyThantump and gimmer0074_
+https://www.reddit.com/r/PokemonTCG/comments/q4ebn8/celebrations_pull_rates_from_778_packs/ _Credit Cardsupply.com.au_
+https://www.instagram.com/p/CV2__4cr-ax/ _Credit Cardzard_
+
+Evolving Skies:
+https://www.reddit.com/r/PokemonTCG/comments/pf5scn/evolving_skies_pull_rate_data_from_5000_packs/ _Credit Cardzard_
+https://www.reddit.com/r/PokemonTCG/comments/paitho/evolving_skies_pull_data_from_10000_packs_opened/ _Credit markzeej_
+
+Chilling Reign:
+https://docs.google.com/spreadsheets/d/10ydahAutE0aFxKT3iGCM99gwp01Q5zsw3zhA7Fih-Zc/edit#gid=1438122875 _Credit markzeej_
+
+Battle Styles:
+https://docs.google.com/spreadsheets/d/1sR4kDFZMMrz2eIJMky1f8_ljho5pMMgfcbB2tYG9ov4/edit#gid=1438122875  _Credit markzeej_
+
+Shining Fates: 
+https://www.reddit.com/r/PokeInvesting/comments/ln5009/compiling_shining_fates_pull_data_and_results/ _Credit honjustice_
