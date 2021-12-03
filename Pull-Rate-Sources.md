@@ -1,21 +1,22 @@
 Be sure to also check the Pack Rarity Calculations doc for some of my own research.
 
-###Gens 1-6
+### Gens 1-6
+
 https://www.flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg _Credit thecardpletionist_
 https://www.flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two _Credit thecardpletionist_
 
-###Gens 1-5
+### Gens 1-5
 https://www.pokebeach.com/forums/threads/card-ratios.81556/ _Credit cataha_
 https://pokegym.net/community/index.php?threads/pokemon-card-pull-ratios.161139/ _Credit flygon_frank_66_
 
-###Gen 3
+### Gen 3
 https://efour.proboards.com/thread/22188/guide-early-series-pull-rates _Credit Zorloth_
 
-###Gens 6-8
+### Gens 6-8
 https://efour.proboards.com/thread/16380/pull-rates-modern-sets _Credit burpies_
 https://cardzard.com/blogs/news _Credit Cardzard_
 
-###Gen 8
+### Gen 8
 Fusion Strike:
 https://twitter.com/PokeTCGiveaways/status/1459331907980824580/photo/1 _Credit Pokemon Giveaways_
 https://www.dropbox.com/s/42torcyaknr3j40/Fusion%20Strike%20Weighted%20Average%20Value%20-%20Booster%20Pack%20-%20Reddit.xlsx?dl=0 _Credit ???_
