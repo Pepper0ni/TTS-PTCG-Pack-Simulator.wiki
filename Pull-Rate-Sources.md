@@ -19,8 +19,14 @@ https://efour.proboards.com/thread/16380/pull-rates-modern-sets _Credit burpies_
 
 https://cardzard.com/blogs/news _Credit Cardzard_
 
+### Gen 7
+Hidden Fates:
+
+https://docs.google.com/spreadsheets/d/1kCHmEJWFNoLHWwPzKd_UZ1_QeyyYZNFaItYHNd4Sp-0/edit#gid=0 and https://www.youtube.com/watch?v=mVFw5oX6rNc _Credit Full Grip Games and Derium's Pokemon_
+
 ### Gen 8
 Fusion Strike:
+
 https://twitter.com/PokeTCGiveaways/status/1459331907980824580/photo/1 _Credit Pokemon Giveaways_
 
 https://www.dropbox.com/s/42torcyaknr3j40/Fusion%20Strike%20Weighted%20Average%20Value%20-%20Booster%20Pack%20-%20Reddit.xlsx?dl=0 _Credit WhiteOutsider_
@@ -28,6 +34,7 @@ https://www.dropbox.com/s/42torcyaknr3j40/Fusion%20Strike%20Weighted%20Average%2
 https://www.reddit.com/r/PokemonTCG/comments/qnvvvo/fusion_strikes_pull_rate_data_3000_packs/ _Credit TheGameCapital_
 
 Celebrations:
+
 https://i.redd.it/r7ci19x45zy71.jpg _Credit Cardzard_
 
 https://www.reddit.com/r/PokemonTCG/comments/qghn3l/celebrations_pull_rates_analyzed/ _Credit DannyThantump and gimmer0074_
@@ -37,6 +44,7 @@ https://www.reddit.com/r/PokemonTCG/comments/q4ebn8/celebrations_pull_rates_from
 https://www.instagram.com/p/CV2__4cr-ax/ _Credit Cardzard_
 
 Evolving Skies:
+
 https://www.reddit.com/r/PokemonTCG/comments/pf5scn/evolving_skies_pull_rate_data_from_5000_packs/ _Credit Cardzard_
 
 https://www.reddit.com/r/PokemonTCG/comments/paitho/evolving_skies_pull_data_from_10000_packs_opened/ _Credit markzeej_
@@ -44,15 +52,19 @@ https://www.reddit.com/r/PokemonTCG/comments/paitho/evolving_skies_pull_data_fro
 https://www.youtube.com/watch?v=L_og_NFVTCk _Credit DannyThantump_
 
 Chilling Reign:
+
 https://docs.google.com/spreadsheets/d/10ydahAutE0aFxKT3iGCM99gwp01Q5zsw3zhA7Fih-Zc/edit#gid=1438122875 _Credit markzeej_
 
 https://www.youtube.com/watch?v=8-dQAyclSCU _Credit DannyThantump_
 
 Battle Styles:
+
 https://docs.google.com/spreadsheets/d/1sR4kDFZMMrz2eIJMky1f8_ljho5pMMgfcbB2tYG9ov4/edit#gid=1438122875  _Credit markzeej_
 
 Shining Fates: 
+
 https://www.reddit.com/r/PokeInvesting/comments/ln5009/compiling_shining_fates_pull_data_and_results/ _Credit honjustice_
 
 Vivid Voltage:
+
 https://www.youtube.com/watch?v=XW_TxBrD5ck _Credit DannyThantump_
