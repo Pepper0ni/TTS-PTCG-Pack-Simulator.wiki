@@ -20,6 +20,10 @@ https://efour.proboards.com/thread/16380/pull-rates-modern-sets _Credit burpies_
 https://cardzard.com/blogs/news _Credit Cardzard_
 
 ### Gen 7
+Unified Minds:
+
+https://www.youtube.com/watch?v=cEfHSDcpFNA _Credit AXE Cards_
+
 Hidden Fates:
 
 https://docs.google.com/spreadsheets/d/1kCHmEJWFNoLHWwPzKd_UZ1_QeyyYZNFaItYHNd4Sp-0/edit#gid=0 and https://www.youtube.com/watch?v=mVFw5oX6rNc _Credit Full Grip Games and Derium's Pokemon_
