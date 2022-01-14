@@ -20,7 +20,12 @@ The box can be expanded to add new sets as they are added to the API. you do thi
         - size: the size of the slot, only needed if cards includes at least 1 range.
         - energy: optional. When present and set to true the slot is declared energy and will be skipped if energy is disabled.
 - pullRate: A **String** containing the data for a table in the same format it would be entered into a script. pullRate is a table containing any number of sub-tables, each containing a single random card slot. The data is arranged as for each follows.
-    - rates: A table containing a number of sub-tables. Each sub-table is a slot and a chance for the slot to be hit (out of 1), the slots are processed in the order they are declared. The chance is optional, and if no chance is declared it is guaranteed to be chosen,
+    - rates: A table containing a number of sub-tables. The slots are processed in the order they are declared.
+        - slot: The slot from which to take a card from.
+        - odds: The chance of the slot to be hit out of 1. putting x/y will cause the computer to divide x by y, making it a way to enter "odds" into table.
+        - Remaining: If true, instead of subtracting the odds from the current roll, takes them from the original roll. This means that you can have a chance that is the stated odds - the chance of hitting another card before this. Useful for Rare Holos when you know the White Code rate
+        - flag: if true, set the flag. This flag persists for the rest of the pack.
+        - flagExclude: if true, and if the flag has been set earlier in the pack, prevent this slot from being processed. 
     - num: The number of times to process this pullRate.
 
 ## Practical Set adding guide.
