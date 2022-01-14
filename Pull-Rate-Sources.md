@@ -1,4 +1,4 @@
-Be sure to also check the Pack Rarity Calculations doc for some of my own research.
+Be sure to also check the Pack Rarity Calculations doc sources used in my own data collection, which are too numerous to list here.
 
 ### Gens 1-6
 
