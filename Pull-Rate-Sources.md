@@ -16,6 +16,7 @@ https://efour.proboards.com/thread/22188/guide-early-series-pull-rates _Credit Z
 
 ### Gen 5
 Ace spec "data":
+
 https://pokegym.net/community/index.php?threads/pull-rates-for-boundaries-crossed.169702/page-10
 
 https://pokegym.net/community/index.php?threads/pull-rates-for-boundaries-crossed.169702/page-9
