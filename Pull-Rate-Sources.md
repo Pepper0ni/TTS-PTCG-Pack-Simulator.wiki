@@ -14,6 +14,15 @@ https://pokegym.net/community/index.php?threads/pokemon-card-pull-ratios.161139/
 ### Gen 3
 https://efour.proboards.com/thread/22188/guide-early-series-pull-rates _Credit Zorloth_
 
+### Gen 5
+Ace spec "data":
+https://pokegym.net/community/index.php?threads/pull-rates-for-boundaries-crossed.169702/page-10
+https://pokegym.net/community/index.php?threads/pull-rates-for-boundaries-crossed.169702/page-9
+https://pokegym.net/community/index.php?threads/plasma-storm-pull-rates.173130/
+https://pokegym.net/community/index.php?threads/plasma-storm-pull-rates.173130/page-2
+https://pokegym.net/community/index.php?threads/plasma-storm-pull-rates.173130/page-3
+https://pokegym.net/community/index.php?threads/pull-rates-for-plasma-freeze.176164/page-7
+
 ### Gens 6-8
 https://efour.proboards.com/thread/16380/pull-rates-modern-sets _Credit burpies_
 
