@@ -1,10 +1,10 @@
 Card order is arranged where the top of the pack is the first option assuming the cards are *face down*. Card order can be verified using Youtube pack openings, but be wary of openers reordering the packs before showing cards in order to build suspense.
 
-Unless specified otherwise, A Reverse Holo can be any Common, Uncommon, Rare Or Rare Holo in the set.
+Unless specified otherwise, A Reverse Holo can be any Common, Uncommon, Rare Or Rare Holo in the set except a basic energy.
 
 I do not currently have Data on POP packs, so they are unimplemented.
 
-Where I have only a range of pull rates to work with, I use the most generous realistic rate given the data presented, to make drafts more interesting. 
+Where I have only a range of pull rates to work with, I either guess the position in the range using the number of cards in the slot if the range covers multiple sets, or otherwise just use the most generous realistic rate given the data presented to make drafts more interesting. 
 
 A note about "White Codes". "White Code" is a modern term for any pack which contains something other than a basic rare in the rare slot (or equivalent in packs where foils replace commons). All normal packs up to and including gen 7^ seem to have a 33% White Code rate, while gen 8 Packs have a 40% White Code rate. This consistent total rate was proven based on where I could get reliable data with Holos included and is often used to calculate Holo rate where it is not stated in sources (which is *very* common with modern sets). Data used to determine this can be found in the data spreadsheet with the exception of some gen 3-4 basic energy data, which I didn't bother saving.
 
@@ -98,7 +98,7 @@ Source Key:
 ### EX Ruby & Sapphire
 * 2 Uncommons
 * 1 Rare
-* 1 Reverse Holo
+* 1 Reverse Holo, can be a basic energy at normal rate(n=36).
 * Premium Slot: 1/6 EX, RWC Holo, 1/3 Basic Energy (n=36), 0therwise Common. (source: Zorloth)
 * 4 Commons
 
@@ -154,6 +154,147 @@ Source Key:
 
 ### EX Unseen Forces
 * 2 Uncommons
-* Rare Slot: 1/72 Gold Star, 1/12 EX, RWC Holo, otherwise Rare. (source: Flipside)
+* Rare Slot: 1/72 Gold Star, 1/12 EX(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
 * 1 Reverse Holo
+* 5 Commons
+
+### EX Delta Species
+* 2 Uncommons
+* Rare Slot: 1/72 Gold Star, 1/36 EX(assumed range position), RWC Holo, otherwise Rare. (source: Flipside, assumed range position)
+* 1 Reverse Holo
+* 5 Commons
+
+### EX Legend Maker
+* 2 Uncommons
+* Rare Slot: 1/72 Gold Star, 1/12 EX(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
+### EX Holon Phantoms
+* 2 Uncommons
+* Rare Slot: 1/72 Gold Star, 1/36 EX, RWC Holo, otherwise Rare. (source: Flipside, assumed range position)
+* Reverse slot: 1/3 Reverse Holo Basic Energy, otherwise Reverse Holo (n=36)
+* 5 Commons
+
+### EX Crystal Guardians
+* 2 Uncommons
+* Rare Slot: 1/72 Gold Star, 1/12 EX(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
+### EX Dragon Frontiers
+* 2 Uncommons
+* Rare Slot: 1/72 Gold Star, 1/12 EX, RWC Holo, otherwise Rare. (source: Zorloth(deeper in the thread))
+* 1 Reverse Holo
+* 5 Commons
+
+### EX Power Keepers
+* 2 Uncommons
+* Rare Slot: 1/36 Gold Star(1/36 to 1/72 range), 1/8 EX(1/8 to 1/12 range), RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
+### Diamond and Pearl
+* 3 Uncommons
+* Rare Slot: 1/36 Lv.X, RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons, with a 1/4 of a random common being replaced with a basic energy (n-36)
+
+### Mysterious Treasures
+* 3 Uncommons
+* Rare Slot: 1/72 Secret Rare, 1/36 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
+### Secret Wonders, Great Encounters and Majestic Dawn
+* 3 Uncommons
+* Rare Slot: 1/36 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
+### Legends Awakened
+* 3 Uncommons
+* Rare Slot: 1/12 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
+### Stormfront and Platinum
+* 3 Uncommons
+* Rare Slot: 1/36 Secret Rare, 1/12 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* Reverse Slot: 1/36 Shiny, otherwise Reverse Holo
+* 5 Commons
+
+### Rising Rivals
+* 3 Uncommons
+* Rare Slot: 1/36 Secret Rare, 1/12 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* Reverse Slot: 1/18 Rotom, otherwise Reverse Holo
+* 5 Commons
+
+### Supreme Victors
+* 3 Uncommons
+* Rare Slot: 1/36 Secret Rare, 1/9 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* Reverse Slot: 1/36 Shiny, otherwise Reverse Holo
+* 5 Commons
+
+### Platinum Arceus
+* 3 Uncommons
+* Rare Slot: 1/12 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* Reverse Slot: 1/36 Shiny, 1/4 Arceus, otherwise Reverse Holo
+* 5 Commons
+
+### HeartGold & SoulSilver
+* 3 Uncommons
+* Rare Slot: 1/108 Secret rare, 1/36 Shiny, 1/18 Legend(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* Reverse Slot: 1/6 Prime(assumed range position), otherwise Reverse Holo
+* 5 Commons, with a 1/4 of a random common being replaced with a basic energy (n-36)
+
+### Unleashed
+* 3 Uncommons
+* Rare Slot: 1/108 Secret rare, 1/12 Legend(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* Reverse Slot: 1/7 Prime(assumed range position), otherwise Reverse Holo
+* 5 Commons
+
+### Undaunted and Triumphant
+* 3 Uncommons
+* Rare Slot: 1/108 Secret rare, 1/18 Legend(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* Reverse Slot: 1/7 Prime(assumed range position), otherwise Reverse Holo
+* 5 Commons
+
+### Call of Legends
+* 3 Uncommons
+* Rare Slot: 1/3 Holo, otherwise Rare. 
+* Reverse Slot: 1/18 Shiny, 1/9 Reverse Holo Basic Energy(n=72), otherwise Reverse Holo (source: Flipside)
+* 5 Commons
+
+### Black & White
+* 3 Uncommons
+* Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare, RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons, with a 1/2.545(n=56) of a random common being replaced with a basic energy (n=36)
+
+### Emerging Powers
+* 3 Uncommons
+* Rare Slot: 1/36 Ultra Rare, RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
+### Next Destinies, Dark Explorers, Dragons Exalted
+* 3 Uncommons
+* Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare, 1/18 EX, RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
+### Dragon Vault
+* 4 Rare holos, with a 1/72 chance of a random 1 being replaced with a Secret Rare Kyurem(n=109. This is basically a guess >.>)
+
+### Boundries Crossed
+* 3 Uncommons
+* Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare, 1/18 EX, RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
+### Plasma Storm
+* 3 Uncommons
+* Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare, 1/18 EX, RWC Holo, otherwise Rare. (source: Flipside)
+* reverse Slot: 1/18 ACE SPEC, otherwise Reverse Holo (source: Forums at the time and n=72 youtube skims)
 * 5 Commons
