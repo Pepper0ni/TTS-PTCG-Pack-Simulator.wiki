@@ -22,6 +22,7 @@ https://pokegym.net/community/index.php?threads/plasma-storm-pull-rates.173130/
 https://pokegym.net/community/index.php?threads/plasma-storm-pull-rates.173130/page-2
 https://pokegym.net/community/index.php?threads/plasma-storm-pull-rates.173130/page-3
 https://pokegym.net/community/index.php?threads/pull-rates-for-plasma-freeze.176164/page-7
+https://pokegym.net/community/index.php?threads/how-rare-is-computer-search.171236/
 
 ### Gens 6-8
 https://efour.proboards.com/thread/16380/pull-rates-modern-sets _Credit burpies_
