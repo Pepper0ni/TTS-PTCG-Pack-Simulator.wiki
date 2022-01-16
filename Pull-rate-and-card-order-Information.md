@@ -278,6 +278,12 @@ Source Key:
 * 1 Reverse Holo
 * 5 Commons
 
+### Noble Victories
+* 3 Uncommons
+* Rare Slot: 1/18 Ultra Rare, RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
+
 ### Next Destinies, Dark Explorers, Dragons Exalted
 * 3 Uncommons
 * Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare, 1/18 EX, RWC Holo, otherwise Rare. (source: Flipside)
@@ -390,6 +396,13 @@ Source Key:
 ### Sun and Moon
 * 3 Uncommons
 * 1 Basic Energy
-* Rare Slot: 1/102.8 Gold, 1/18 Ultra Rare, 1/15 EX, RWC Holo, otherwise Rare. (n=8100)
+* Rare Slot: 1/121.14 Gold, 1/69.1 Rainbow, 1/23.8 Full Art, 1/9 GX, RWC Holo, otherwise Rare. (n=8100)
+* 1 Reverse Holo
+* 5 Commons
+
+### Guardians Rising
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/122.8 Gold, 1/77.33 Rainbow, 1/27.84 Full Art, 1/9 GX, RWC Holo, otherwise Rare. (Source:burpies)
 * 1 Reverse Holo
 * 5 Commons
