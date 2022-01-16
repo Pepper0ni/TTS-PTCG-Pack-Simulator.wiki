@@ -364,13 +364,32 @@ Source Key:
 ### Generations
 * 2 Uncommons
 * 1 RC Common
-* Rare Slot: 1/61 Zard EX or M Zard EX(they seem rarer than other EXs), 1/7 EX, otherwise Rare. (n=)
-* RC Uncommon Slot: 1/36 RC FA, 1/15 RC FA EX, 1/6 RC EX, otherwise RC Uncommon
-* Reverse Slot: 1/2 Rare Holo, otherwise Reverse Holo (n=)
-* *Usually* 3 Commons, and a Basic energy in a random position among them, but this seems to be a very common and universal error pack with packs containing 0 or 2 energy about 5% of the time each (with a slight tilt towards no energy). I've approximated it 10 2 commons + 1/14 chance of a basic energy over the 3rd common and a 1/14 chance of the basic energy being replaced with a 4th common. More data/better maths/some idea of the intention (PTCGO pull rates?) would be really nice. This also seems to have a small chance to happen to similar energy distributions in other sets (observed in XY).
+* Rare Slot: 1/61 Zard EX or M Zard EX, 1/43.5 FA, 1/5.2 EX, 1/9.5 Holo, otherwise Rare.(n=608, zards seem rarer than other EXs being as rare or rarer per card than the FAs. Combining them with FAs gives a convinient 1/25.33 pull rate too. needs more sample size to be sure)
+* RC Uncommon Slot: 1/36 RC FA, 1/15 RC FA EX, 1/6 RC EX, otherwise RC Uncommon (n=608)
+* 1 Reverse Holo where reverse holo energies are twice as common as other reverses (n=500)
+* *Usually* 3 Commons, and a Basic energy in a random position among them, but this seems to be a very common and universal error pack with packs containing 0 or 2 energy about 5% of the time each (with a slight tilt towards no energy). I've approximated it 10 2 commons + 1/14 chance of a basic energy over the 3rd common and a 1/14 chance of the basic energy being replaced with a 4th common. More data/better maths/some idea of the intention (PTCGO pull rates?) would be really nice. This also seems to have a small chance to happen to similar energy distributions in other sets (observed in XY).(n=108)
 
 ### Fates Collide
 * 3 Uncommons
 * Rare Slot: 1/102.8 Secret rare, 1/18 Ultra Rare, 1/7.6 EX, RWC Holo, otherwise Rare. (n=720)
 * Reverse Slot: 1/15.3 BREAK(green code only, 1/10.17 of green codes), otherwise Reverse Holo
+* 5 Commons
+
+### Steam Siege
+* 3 Uncommons
+* Rare Slot: 1/102.8 Secret rare, 1/18 Ultra Rare, 1/15 EX, RWC Holo, otherwise Rare. (n=2516)
+* Reverse Slot: 1/15 BREAK(green code only, 1/10 of green codes), otherwise Reverse Holo
+* 5 Commons
+
+### Evolutions
+* 3 Uncommons, each having a 1/23.2 chance of being replaced with a secret rare (1/7.74 total, I have seen 2 secret packs, but it may be a generations error style error pack not a flat rate per slot, needs a lot of of sample size specifically for that to confirm)(n=1712)
+* Rare Slot: 1/15 Gold, 1/8.3 EX, 1/10.1 Holo, otherwise Rare. (n=1712)
+* Reverse Slot: 1/20.1 BREAK(green code only, 1/15.7 of green codes), otherwise Reverse Holo with Reverse energy being twice as Normal(n=1712)
+* 5 Commons, one of which has a 1/3 chance of being replaced by a Basic Energy
+
+### Sun and Moon
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/102.8 Gold, 1/18 Ultra Rare, 1/15 EX, RWC Holo, otherwise Rare. (n=8100)
+* 1 Reverse Holo
 * 5 Commons
