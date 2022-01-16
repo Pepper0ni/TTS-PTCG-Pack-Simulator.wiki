@@ -290,11 +290,87 @@ Source Key:
 ### Boundries Crossed
 * 3 Uncommons
 * Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare, 1/18 EX, RWC Holo, otherwise Rare. (source: Flipside)
+* reverse Slot: 1/18 ACE SPEC, otherwise Reverse Holo (source: Forums at the time(see sources page) and n=72 youtube skims)
+* 5 Commons
+
+### Plasma Storm, Plasma Freeze and Plasma Blast
+* 3 Uncommons
+* Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare, 1/18 EX, RWC Holo, otherwise Rare. (source: Flipside)
+* Reverse Slot: 1/18 ACE SPEC, otherwise Reverse Holo (source: Forums at the time(see sources page), might be less but would want proper data before making it stingier)
+* 5 Commons
+
+### Plasma Storm, Plasma Freeze and Plasma Blast
+* 3 Uncommons
+* Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare, 1/18 EX, RWC Holo, otherwise Rare. (source: Flipside)
+* Reverse Slot: 1/18 ACE SPEC, otherwise Reverse Holo (source: Forums at the time(see sources page), might be less but would want proper data before making it stingier)
+* 5 Commons
+
+### Legendary Treasures
+* 2 Uncommons
+* 1 RC Common
+* RC Uncommon Slot: 1/7 RC EX, 1/3.8 RC Full Art, otherwise RC Uncommon
+* Rare Slot: 1/72 Gold, 1/7 EX, otherwise Rare. (n=144)
+* Reverse Slot: 1/2 Rare Holo, otherwise Reverse Holo 
+* 4 Commons
+
+### X&Y
+* 3 Uncommons
+* Rare Slot: 1/36 Ultra Rare, 1/18 EX, RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons, with a 1/2 of a random common being replaced with a basic energy (n-36)
+
+### Flashfire, Furious Fists and Phantom Forces
+* 3 Uncommons
+* Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare(assumed range position), 1/18 EX(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
 * 1 Reverse Holo
 * 5 Commons
 
-### Plasma Storm
+### Primal Clash
 * 3 Uncommons
-* Rare Slot: 1/72 Secret rare, 1/36 Ultra Rare, 1/18 EX, RWC Holo, otherwise Rare. (source: Flipside)
-* reverse Slot: 1/18 ACE SPEC, otherwise Reverse Holo (source: Forums at the time and n=72 youtube skims)
+* Rare Slot: 1/72 Secret rare, 1/18 Ultra Rare, 1/9 EX, RWC Holo, otherwise Rare. (in line with later ORAS sets, agreeing with flipside's increase in pull rate)
+* 1 Reverse Holo
+* 5 Commons
+
+### Double Crisis
+* 2 Uncommons
+* Rare Slot: 1/6.5 EX, Otherwise Holo. (n=300)
+* 1 Reverse Holo
+* 3 Commons
+
+### Roaring Skies
+* 3 Uncommons
+* Rare Slot: 1/111.1 Secret rare, 1/18.8 Ultra Rare, 1/9 EX, RWC Holo, otherwise Rare. (n=1000)
+* 1 Reverse Holo
+* 5 Commons
+
+### Ancient Origins
+* 3 Uncommons
+* Rare Slot: 1/125 Secret rare, 1/18 Ultra Rare(includes the gold primals/mega ray), 1/9 EX, RWC Holo, otherwise Rare. (n=1000)
+* 1 Reverse Holo
+* 5 Commons
+
+### BREAKthrough
+* 3 Uncommons
+* Rare Slot: 1/136.6 Secret rare, 1/18.5 Ultra Rare, 1/11.1 EX, RWC Holo, otherwise Rare. (n=1500)
+* Reverse Slot: 1/12.5 BREAK (green code only, 1/8.325 of green codes), otherwise Reverse Holo
+* 5 Commons
+
+### BREAKpoint
+* 3 Uncommons
+* Rare Slot: 1/166.6 Secret rare, 1/18.5 Ultra Rare, 1/11.1 EX, RWC Holo, otherwise Rare. (n=1000)
+* Reverse Slot: 1/14.28 BREAK(green code only, 1/9.51 of green codes), otherwise Reverse Holo
+* 5 Commons
+
+### Generations
+* 2 Uncommons
+* 1 RC Common
+* Rare Slot: 1/61 Zard EX or M Zard EX(they seem rarer than other EXs), 1/7 EX, otherwise Rare. (n=)
+* RC Uncommon Slot: 1/36 RC FA, 1/15 RC FA EX, 1/6 RC EX, otherwise RC Uncommon
+* Reverse Slot: 1/2 Rare Holo, otherwise Reverse Holo (n=)
+* *Usually* 3 Commons, and a Basic energy in a random position among them, but this seems to be a very common and universal error pack with packs containing 0 or 2 energy about 5% of the time each (with a slight tilt towards no energy). I've approximated it 10 2 commons + 1/14 chance of a basic energy over the 3rd common and a 1/14 chance of the basic energy being replaced with a 4th common. More data/better maths/some idea of the intention (PTCGO pull rates?) would be really nice. This also seems to have a small chance to happen to similar energy distributions in other sets (observed in XY).
+
+### Fates Collide
+* 3 Uncommons
+* Rare Slot: 1/102.8 Secret rare, 1/18 Ultra Rare, 1/7.6 EX, RWC Holo, otherwise Rare. (n=720)
+* Reverse Slot: 1/15.3 BREAK(green code only, 1/10.17 of green codes), otherwise Reverse Holo
 * 5 Commons
