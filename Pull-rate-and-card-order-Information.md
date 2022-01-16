@@ -384,13 +384,13 @@ Source Key:
 ### Steam Siege
 * 3 Uncommons
 * Rare Slot: 1/102.8 Secret rare, 1/18 Ultra Rare, 1/15 EX, RWC Holo, otherwise Rare. (n=2516)
-* Reverse Slot: 1/15 BREAK(green code only, 1/10 of green codes), otherwise Reverse Holo
+* Reverse Slot: 1/15 BREAK (green code only, 1/10 of green codes), otherwise Reverse Holo
 * 5 Commons
 
 ### Evolutions
 * 3 Uncommons, each having a 1/23.2 chance of being replaced with a secret rare (1/7.74 total, I have seen 2 secret packs, but it may be a generations error style error pack not a flat rate per slot, needs a lot of of sample size specifically for that to confirm)(n=1712)
 * Rare Slot: 1/15 Gold, 1/8.3 EX, 1/10.1 Holo, otherwise Rare. (n=1712)
-* Reverse Slot: 1/20.1 BREAK(green code only, 1/15.7 of green codes), otherwise Reverse Holo with Reverse energy being twice as Normal(n=1712)
+* Reverse Slot: 1/20.1 BREAK (green code only, 1/15.7 of green codes), otherwise Reverse Holo with Reverse energy being twice as Normal(n=1712)
 * 5 Commons, one of which has a 1/3 chance of being replaced by a Basic Energy
 
 ### Sun and Moon
@@ -403,6 +403,27 @@ Source Key:
 ### Guardians Rising
 * 3 Uncommons
 * 1 Basic Energy
-* Rare Slot: 1/122.8 Gold, 1/77.33 Rainbow, 1/27.84 Full Art, 1/9 GX, RWC Holo, otherwise Rare. (Source:burpies)
+* Rare Slot: 1/122.8 Gold, 1/77.33 Rainbow, 1/27.84 Full Art, 1/9 GX, RWC Holo, otherwise Rare. (Source: burpies)
+* 1 Reverse Holo
+* 5 Commons
+
+### Burning Shadows
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/105.8 Gold, 1/62.8 Rainbow, 1/25.44 Full Art, 1/9.14 GX, RWC Holo, otherwise Rare. (Source: burpies)
+* 1 Reverse Holo
+* 5 Commons
+
+### Shining Legends
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/109.7 Tube Mewtwo, 1/66.8 Rainbow, 1/35.7 Full Art Pokemon, 1/85.3 Full Art Breeder, 1/11.45 Shiny, 1/8.44 GX, otherwise Holo. (Source: burpies)
+* Reverse Slot: 1/3.75 chance to be a Reverse holo basic Energy, otherwise a Reverse Holo (n=500)
+* 5 Commons
+
+### Crimson Invasion
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/90 Gold, 1/90 Rainbow, 1/22.5 Full Art, 1/12 GX, RWC Holo, otherwise Rare. (Source: burpies)
 * 1 Reverse Holo
 * 5 Commons
