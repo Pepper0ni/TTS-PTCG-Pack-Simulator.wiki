@@ -427,3 +427,81 @@ Source Key:
 * Rare Slot: 1/90 Gold, 1/90 Rainbow, 1/22.5 Full Art, 1/12 GX, RWC Holo, otherwise Rare. (Source: burpies)
 * 1 Reverse Holo
 * 5 Commons
+
+### Ultra Prism
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/128.77 Gold, 1/66.96 Rainbow, 1/42.92 Full Art Poke, 1/50.73 Full Art Trainers, 1/12.49 GX, RWC Holo, otherwise Rare. (Source: burpies)
+* Reverse Slot: 1/11.47 Prism Star, otherwise Reverse Holo.
+* 5 Commons
+
+### Forbidden Light
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/140.44 Gold, 1/74.35 Rainbow, 1/43.6 Full Art Poke, 1/79 Full Art Trainers, 1/13.45 GX, RWC Holo, otherwise Rare. (Source: burpies)
+* Reverse Slot: 1/12.64 Prism Star, otherwise Reverse Holo.
+* 5 Commons
+
+### Celestial Storm
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/133.8 Gold, 1/82.2 Rainbow, 1/47.7 Full Art Poke, 1/59.2 Full Art Trainers, 1/9.67 GX, RWC Holo, otherwise Rare. (Source: burpies)
+* Reverse Slot: 1/18.2 Prism Star, otherwise Reverse Holo. 
+* 5 Commons
+
+### Dragon Majesty
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/129.6 Gold, 1/43.2 Rainbow, 1/32.4 Full Art Poke, 1/26 Full Art Trainers, 1/6.5 GX, otherwise Holo. (Source: burpies)
+* Reverse Slot: 1/9.25 Prism Star, otherwise Reverse Holo.
+* 5 Commons
+
+### Lost Thunder
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/98 Gold, 1/75 Rainbow, 1/32 Full Art Poke, 1/80 Full Art Trainers, 1/9.75 GX, RWC Holo, otherwise Rare. (Source: burpies)
+* Reverse Slot: 1/8.2 Prism Star, otherwise Reverse Holo.
+* 5 Commons
+
+### Team Up
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/145 Gold, 1/97 Rainbow, 1/41.5 Full Art Poke, 1/41.5 Full Art Trainers, 1/10.75 GX, RWC Holo, otherwise Rare. (Source: burpies)
+* Reverse Slot: 1/16.7 Prism Star, otherwise Reverse Holo.
+* 5 Commons
+
+### Detective Pikachu
+* Rare Slot: 1/2.7 White Star Holo, otherwise Black Star Holo. (Source: burpies)
+* 3 Commons
+
+### Unbroken Bonds
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/111 Gold, 1/72 Rainbow, 1/32.1 Full Art Poke, 1/99.69 Full Art Trainers, 1/10.13 GX, RWC Holo, otherwise Rare. (Source: burpies)
+* 1 Reverse Holo
+* 5 Commons
+
+### Unified Minds
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/111.1 Gold, 1/69.4 Rainbow, 1/31.3 Full Art Poke, 1/85.4 Full Art Trainers, 1/8.2 GX(n=8496), RWC Holo, otherwise Rare. (Source: burpies)
+* 1 Reverse Holo
+* 5 Commons
+
+### Hidden Fates
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/63 Rainbow, 1/78.2 Full Art Poke, 1/47.7 Full Art Trainer, 1/6.6 GX, RWC Holo(assumed), otherwise Rare. (Source: n=1002-4932)
+* Reverse Slot: 1/112 Gold, 1/76.1 Full Art Trainer, 1/9.1 Shiny GX, 1/4.5 Shiny, 1/30.36 chance to be a Reverse holo basic Energy(n=1002), otherwise a Reverse Holo (Source: burpies)
+* 5 Commons
+
+### Cosmic Eclipse
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/112 Gold, 1/66.75 Rainbow, 1/37.33 Full Art Poke, 1/801.15 Full Art Trainers, 1/8.4 GX, RWC Holo, otherwise Rare. (Source: burpies)
+* Reverse Slot: 1/9.9 Poke&Trainer Secret, otherwise Reverse Holo
+* 5 Commons
+
+Note that from here on White Code rater becomes 40%
+
+### Sword and Shield
