@@ -502,6 +502,79 @@ Source Key:
 * Reverse Slot: 1/9.9 Poke&Trainer Secret, otherwise Reverse Holo
 * 5 Commons
 
-Note that from here on White Code rater becomes 40%
+Note that from here on White Code rate becomes 40%
 
 ### Sword and Shield
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/107.5 Gold, 1/81.8 Rainbow, 1/35 Full Art Poke, 1/109 Full Art Trainers, 1/44.7 Vmax, 1/7 V, RWC Holo, otherwise Rare. (n=6788)
+* 1 Reverse Holo
+* 5 Commons
+
+### Rebel Clash
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/105.2 Gold, 1/66.7 Rainbow, 1/33 Full Art Poke, 1/137 Full Art Trainers, 1/29.5 Vmax, 1/8 V, RWC Holo, otherwise Rare. (Source: burpies)
+* 1 Reverse Holo
+* 5 Commons
+
+### Darkness Ablaze
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/114.5 Gold, 1/84 Rainbow, 1/36.8 Full Art Poke, 1/88.4 Full Art Trainers, 1/26 Vmax, 1/8 V, RWC Holo, otherwise Rare. (Source: burpies)
+* 1 Reverse Holo
+* 5 Commons
+
+### Champions Path
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/240.4 Shiny Charizard, 1/112.4 Gold Food Tin, 1/62.8 Rainbow, 1/26.6 Full Art Poke, 1/61.4 Full Art Trainers, 1/28.1 Vmax, 1/6.35 V, otherwise Holo. (Source: n=3192-4549)
+* Reverse Slot: 1/10.5 Reverse Holo Basic Energy, otherwise Reverse Holo (n=1457)
+* 5 Commons
+
+### Vivid Voltage
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/97 Gold, 1/71 Rainbow, 1/36 Full Art Poke, 1/82 Full Art Trainers, 1/22.5 Vmax, 1/7.5 V, RWC Holo, otherwise Rare. (n=3696)
+* Reverse Slot: 1/18 Amazing rare, otherwise Reverse Holo (n=3696)
+* 5 Commons
+
+### Shining fates
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/81.6 Rainbow, 1/192.6 Full Art Alcreme, 1/31.6 Full Art Trainers, 1/19.7 Vmax, 1/9 V, RWC Holo(assumed), otherwise Rare. (n=5146)
+* Reverse Slot: 1/98.8 Gold, 1/28 Shiny Vmax, 1.16 shiny V, 1/17.25 Amazing rare,1/4.45 basic shiny, otherwise Reverse Holo (n=2959-5146)
+* 5 Commons
+
+### Battle Styles
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/697 Alt Art Vmax, 1/159 Alt Art V, 1/106.5 Gold, 1/91 Rainbow, 1/55 Full Art Poke, 1/71.5 Full Art Trainers, 1/23 Vmax, 1/8 V, RWC Holo, otherwise Rare. (n=1405-21600)
+* 1 Reverse Holo
+* 5 Commons
+
+### Chilling Reign
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/611 Alt Art Vmax, 1/132 Alt Art V, 1/106.5 Gold, 1/95.5 Rainbow, 1/56.5 Full Art Poke, 1/78 Full Art Trainers, 1/24 Vmax, 1/8 V, RWC Holo, otherwise Rare. (n=7592-25674)
+* 1 Reverse Holo
+* 5 Commons
+
+### Evolving Skies
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/289 Alt Art Vmax, 1/94.5 Alt Art V, 1/106 Gold, 1/97.5 Rainbow, 1/50 Full Art Poke, 1/162 Full Art Trainers, 1/16 Vmax, 1/11 V, RWC Holo, otherwise Rare. (n=1944-26816)
+* 1 Reverse Holo
+* 5 Commons
+
+### Celebrations
+* Holo Slot: 1/147 gold Mew, 1/24.5 Full Art Research, 1/13 VMax, 1/9 Pikachu, 1/4 V, otherwise Rare Holo
+* Classic Slot: 1/8.3 Rare Group Classic, 1/64 Garchomp lv X, 1/3.75 Common Group Classic, otherwise Rare. Full Details are here https://github.com/Pepper0ni/TTS-PTCG-Pack-Simulator/wiki/Celebrations-Classic-Collection-Groupings (n=9163)
+* 2 Rares
+
+### Fusion Strike
+* 3 Uncommons
+* 1 Basic Energy
+* Rare Slot: 1/271 Alt Art Vmax, 1/131 Alt Art V, 1/124 Gold, 1/125 Rainbow, 1/61 Full Art Poke, 1/70 Full Art Trainers, 1/29 Vmax, 1/8 V, RWC Holo, otherwise Rare. (n=)
+* 1 Reverse Holo
+* 5 Commons
