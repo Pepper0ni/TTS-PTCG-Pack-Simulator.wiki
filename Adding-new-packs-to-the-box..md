@@ -3,7 +3,8 @@ The box can be expanded to add new sets as they are added to the API. you do thi
 - setName: The name of the set. This much match the name of the set in the API's data so it can find it. Check the name of sets on their [data github](https://github.com/PokemonTCG/pokemon-tcg-data/blob/master/sets/en.json)
 - size: The size of the set. This is optional and defaults to 300. Entering this ensures that the parallel API searches are as efficient as they can be, but this should be left undeclared for sets likely to expand in future (such as the latest gen's promos)
 - setID: The id of the Set on the API
-- unordered: Optional. If for whatever reason the sort of the cards returned is prolematic, set this to true to use a different sort
+- unordered: Optional. If for whatever reason the sort of the cards returned is problematic, set this to true to use a different sort
+- SMEnergy: Optional. If true, adds the 9 Sun and Moon Basic Energies to the bottom of the set deck.
 - subSet: If a pack needs to call more than 1 set, you can add a subSet. A subSet is a second set which is added to the end of the main set before caching. subSet is a table with 3 entries.
     - setName: The name of the subSet
     - setID: The id of the subSet on the API
@@ -23,7 +24,7 @@ The box can be expanded to add new sets as they are added to the API. you do thi
     - rates: A table containing a number of sub-tables. The slots are processed in the order they are declared.
         - slot: The slot from which to take a card from.
         - odds: The chance of the slot to be hit out of 1. putting x/y will cause the computer to divide x by y, making it a way to enter "odds" into table.
-        - Remaining: If true, instead of subtracting the odds from the current roll, takes them from the original roll. This means that you can have a chance that is the stated odds - the chance of hitting another card before this. Useful for Rare Holos when you know the White Code rate
+        - remaining: If true, instead of subtracting the odds from the current roll, takes them from the original roll. This means that you can have a chance that is the stated odds - the chance of hitting another card before this. Useful for Rare Holos when you know the White Code rate
         - flag: if true, set the flag. This flag persists for the rest of the pack.
         - flagExclude: if true, and if the flag has been set earlier in the pack, prevent this slot from being processed. 
     - num: The number of times to process this pullRate.
@@ -37,5 +38,5 @@ The box can be expanded to add new sets as they are added to the API. you do thi
 - Get the [rarity getter](https://github.com/Pepper0ni/TTS-PTCG-rarity-getter) and enter the ID of the set into the textbox, then use it. A list of cards in each rarity should soon appear in your notes. Copy it elsewhere for later. If you have a subSet, you'll have to run it separately and add the number of cards in the main set to all the returned numbers.
 - Populate the slots with the cards of the correct rarity. for simple rarities you may be able to just copy the whole table but there are often several rarities within "ultra rare" at minimum, and energies of often listed as common. You do not need to declare a size as this does not use ranges (ranges do not make the code more efficient, they are for the coders benefit). You may have to reorder, add or delete slots in some cases.
 - Research the pack's pull rates and card order, changing, adding and removing pullRates and the order and num in slots as required. **Remember that each pullRate run adds the card it generates.**
-- Populate the reverse slot. The reverse slot is **usually** the commons, uncommons, rares and rare holos only. Sometimes other rarities may appear in the reverse slot as an abnormal rate, in which case create a pullRate to handle it.
+- Populate the reverse slot. The reverse slot is usually the commons, uncommons, rares and rare holos only. Sometimes other rarities may appear in the reverse slot as an abnormal rate, in which case create a pullRate to handle it.
 - Update the box script, reload the script by changing sets and going back to the one you are testing with, and pull out packs to test.
