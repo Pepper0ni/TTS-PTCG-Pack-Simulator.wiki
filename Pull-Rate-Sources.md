@@ -32,11 +32,29 @@ https://pokegym.net/community/index.php?threads/pull-rates-for-plasma-freeze.176
 https://pokegym.net/community/index.php?threads/how-rare-is-computer-search.171236/
 
 ### Gens 6-8
-https://efour.proboards.com/thread/16380/pull-rates-modern-sets _Credit burpies_
-
 https://cardzard.com/blogs/news _Credit Cardzard_
 
+### Gen 6
+https://docs.google.com/spreadsheets/d/1Qct7IOTe7W1CamyYBwKgImGBituap8QwnuFJ7xl1m9E/edit#gid=0 _Credit ???_
+
+Steam Siege:
+
+https://www.youtube.com/watch?v=VqjYyBaBuRM _Credit Spielmans Collectibles_
+
+https://www.youtube.com/watch?v=BRUKtUo4p4Y https://www.youtube.com/watch?v=uEH57Bu-Ecg _Credit Derium's Pokemon_
+
+Fates Collide:
+
+https://www.youtube.com/watch?v=uWT_i-jaK2Q _Credit Spielmans Collectibles_
+
+### Gens 7-8
+https://efour.proboards.com/thread/16380/pull-rates-modern-sets _Credit burpies_
+
 ### Gen 7
+Sun & Moon:
+
+https://www.youtube.com/watch?v=1Gjp8_qdAAU _Credit Spielmans Collectibles_
+
 Unified Minds:
 
 https://www.youtube.com/watch?v=cEfHSDcpFNA _Credit AXE Cards_
@@ -53,6 +71,8 @@ https://twitter.com/PokeTCGiveaways/status/1459331907980824580/photo/1 _Credit P
 https://www.dropbox.com/s/42torcyaknr3j40/Fusion%20Strike%20Weighted%20Average%20Value%20-%20Booster%20Pack%20-%20Reddit.xlsx?dl=0 _Credit WhiteOutsider_
 
 https://www.reddit.com/r/PokemonTCG/comments/qnvvvo/fusion_strikes_pull_rate_data_3000_packs/ _Credit TheGameCapital_
+
+https://www.youtube.com/watch?v=7hQW-ocJI7s _Credit DannyThantump_
 
 Celebrations:
 
@@ -84,8 +104,12 @@ https://docs.google.com/spreadsheets/d/1sR4kDFZMMrz2eIJMky1f8_ljho5pMMgfcbB2tYG9
 
 Shining Fates: 
 
-https://www.reddit.com/r/PokeInvesting/comments/ln5009/compiling_shining_fates_pull_data_and_results/ _Credit honjustice_
+https://www.reddit.com/r/PokemonTCG/comments/lpp7qt/shining_fates_pull_rate_statistics_community/ _Credit witlock89_
 
 Vivid Voltage:
 
 https://www.youtube.com/watch?v=XW_TxBrD5ck _Credit DannyThantump_
+
+Sword and Shield:
+
+https://www.youtube.com/watch?v=wrJYolfDDxg _Credit TheGameCapital_
