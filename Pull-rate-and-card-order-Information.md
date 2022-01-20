@@ -10,7 +10,7 @@ A note about "White Codes". "White Code" is a modern term for any pack which con
 
 ^Technically, it may have changed sometime in gen 7, but this seems unlikely based on a source mentioning more white codes than usual in SwSh base and that lining up with a generation change.
 
-A note about Data. For many old packs my sources are old forums, blogs which also source old forums, and unverifiable forum posts. These have sometimes proven unreliable for packs as recent as gen 6's BREAKs, and I simply don't have the patience to watch the thousands of pack openings needed to properly confirm data. Proper pack-opening data would be *much* preferred to what is basically hearsay, and if anyone wants to submit such sourced data to me of reasonable sample size, that would be great.
+A note about Data. For many old packs my sources are old forums, blogs which also source old forums, and unverifiable forum posts. These have sometimes proven unreliable for packs as recent as gen 6's BREAKs, and I simply don't have the patience to watch the thousands of pack openings needed to properly confirm data. Proper pack-opening data would be *much* preferred to what is basically hearsay, and if anyone wants to submit such sourced data to me of reasonable sample size, that would be great. Additionally, I have "caught" several instances of in demand cards having significantly lower pull rates that others of the same Official Rarity even in the same pack. I would reccomend taking per-card pull rates of pulls where possible, especially where Charizards, Eeveelutions and Waifus are involved. Note that my required sample size to call single card rarities is very high (5000 minimum, ideally higher)
 
 Source Key: 
 
@@ -549,7 +549,7 @@ Note that from here on White Code rate becomes 40%
 ### Battle Styles
 * 3 Uncommons
 * 1 Basic Energy
-* Rare Slot: 1/697 Alt Art Vmax, 1/159 Alt Art V, 1/106.5 Gold, 1/91 Rainbow, 1/55 Full Art Poke, 1/71.5 Full Art Trainers, 1/23 Vmax, 1/8 V, RWC Holo, otherwise Rare. (n=1405-21600)
+* Rare Slot: 1/697 Alt Art Vmax, 1/159 Alt Art V, 1/106.5 Gold, 1/91 Rainbow, 1/55 Full Art Poke, 1/71.5 Full Art Trainers(Phobe is rarer,1/673 while others are 1/80 between 5 others), 1/23 Vmax, 1/8 V, RWC Holo, otherwise Rare. (n=1405-21600)
 * 1 Reverse Holo
 * 5 Commons
 
@@ -563,7 +563,7 @@ Note that from here on White Code rate becomes 40%
 ### Evolving Skies
 * 3 Uncommons
 * 1 Basic Energy
-* Rare Slot: 1/289 Alt Art Vmax, 1/94.5 Alt Art V, 1/106 Gold, 1/97.5 Rainbow, 1/50 Full Art Poke, 1/162 Full Art Trainers, 1/16 Vmax, 1/11 V, RWC Holo, otherwise Rare. (n=1944-26816)
+* Rare Slot: 1/289 Alt Art Vmax, 1/94.5 Alt Art V, 1/106 Gold, 1/97.5 Rainbow(Eeveelutions are rarer, 1/710 between 4 compared to 1/113 between 12 others), 1/50 Full Art Poke, 1/162 Full Art Trainers, 1/16 Vmax, 1/11 V, RWC Holo, otherwise Rare. (n=1944-26816)
 * 1 Reverse Holo
 * 5 Commons
 
