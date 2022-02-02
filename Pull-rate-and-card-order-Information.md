@@ -96,23 +96,23 @@ Source Key:
 * 4 Commons
 
 ### EX Ruby & Sapphire
-* 2 Uncommons
 * 1 Rare
 * 1 Reverse Holo, can be a basic energy at normal rate(n=36).
+* 2 Uncommons
 * Premium Slot: 1/6 EX, RWC Holo, 1/3 Basic Energy (n=36), 0therwise Common. (source: Zorloth)
 * 4 Commons
 
 ### EX Sandstorm
-* 2 Uncommons
 * 1 Rare
 * 1 Reverse Holo
+* 2 Uncommons
 * Premium Slot: 1/6 EX, RWC Holo, otherwise Common. (source: Zorloth)
 * 4 Commons
 
 ### EX Dragon
-* 2 Uncommons
 * 1 Rare
 * 1 Reverse Holo
+* 2 Uncommons
 * Premium Slot: 1/36 Secret Rare, 1/6 EX, RWC Holo, otherwise Common. (source: Zorloth)
 * 4 Commons
 
@@ -575,6 +575,6 @@ Note that from here on White Code rate becomes 40%
 ### Fusion Strike
 * 3 Uncommons
 * 1 Basic Energy
-* Rare Slot: 1/271 Alt Art Vmax, 1/131 Alt Art V, 1/124 Gold, 1/125 Rainbow, 1/61 Full Art Poke, 1/70 Full Art Trainers, 1/29 Vmax, 1/8 V, RWC Holo, otherwise Rare. (n=)
+* Rare Slot: 1/271 Alt Art Vmax, 1/131 Alt Art V, 1/124 Gold, 1/125 Rainbow, 1/61 Full Art Poke, 1/70 Full Art Trainers, 1/29 Vmax, 1/8 V, RWC Holo, otherwise Rare. (n=7344-12405)
 * 1 Reverse Holo
 * 5 Commons
