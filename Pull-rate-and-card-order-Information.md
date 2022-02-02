@@ -112,9 +112,9 @@ Source Key:
 ### EX Dragon
 * 1 Rare
 * 1 Reverse Holo
+* Premium Slot: 1/36 Secret Rare, 1/6 EX, RWC Holo, otherwise Common with the other Commons. (source: Zorloth)
 * 2 Uncommons
-* Premium Slot: 1/36 Secret Rare, 1/6 EX, RWC Holo, otherwise Common. (source: Zorloth)
-* 4 Commons
+* 4 Commons, or 5 if "Green Code".
 
 ### EX Team Magma vs Team Aqua
 * 2 Uncommons
