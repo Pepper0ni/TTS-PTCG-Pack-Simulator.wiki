@@ -575,6 +575,13 @@ Note that from here on White Code rate becomes 40%
 ### Fusion Strike
 * 3 Uncommons
 * 1 Basic Energy
-* Rare Slot: 1/271 Alt Art Vmax, 1/131 Alt Art V, 1/124 Gold, 1/125 Rainbow, 1/61 Full Art Poke, 1/70 Full Art Trainers, 1/29 Vmax, 1/8 V, RWC Holo, otherwise Rare. (n=7344-12405)
+* Rare Slot: 1/271 Alt Art Vmax, 1/131 Alt Art V, 1/124 Gold, 1/125 Rainbow, 1/61 Full Art Poke, 1/70 Full Art Trainer, 1/29 Vmax, 1/8 V, RWC Holo, otherwise Rare. (n=7344-12405)
 * 1 Reverse Holo
+* 5 Commons
+
+### Brilliant Stars (permilinary)
+* 3 Uncommons
+* Basic Energy slot: 1/9 chance of a VStar marker, otherwise Basic Energy. (n=36)
+* Rare Slot: 1/133.2 Alt Art V, 1/121 Gold, 1/102.5 Rainbow, 1/44.4 Full Art Poke, 1/63.4 Full Art Trainer, 1/133.3 Vmax, 1/63.4 VStar, 1/7.7 V, RWC Holo, otherwise Rare. (n=1332)
+* Reverse Slot: 1/102.5 TG Secret, 1/133 TG Trainer,1/102.5 TG VMax,1/102.5 TG V,1/11.78 TG Holo, 
 * 5 Commons
