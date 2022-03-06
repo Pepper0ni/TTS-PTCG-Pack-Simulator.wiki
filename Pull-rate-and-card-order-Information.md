@@ -535,7 +535,7 @@ Note that from here on White Code rate becomes 40%
 ### Vivid Voltage
 * 3 Uncommons
 * 1 Basic Energy
-* Rare Slot: 1/97 Gold, 1/71 Rainbow, 1/36 Full Art Poke, 1/82 Full Art Trainers, 1/22.5 Vmax, 1/7.5 V, RWC Holo, otherwise Rare. (n=3696)
+* Rare Slot: 1/96 Gold, 1/72 Rainbow, 1/36 Full Art Poke, 1/81.6 Full Art Trainers, 1/22.5 Vmax, 1/7.56 V, RWC Holo, otherwise Rare. (n=3696)
 * Reverse Slot: 1/18 Amazing rare, otherwise Reverse Holo (n=3696)
 * 5 Commons
 
@@ -569,7 +569,7 @@ Note that from here on White Code rate becomes 40%
 
 ### Celebrations
 * Holo Slot: 1/147 gold Mew, 1/24.5 Full Art Research, 1/13 VMax, 1/9 Pikachu, 1/4 V, otherwise Rare Holo
-* Classic Slot: 1/8.3 Rare Group Classic, 1/64 Garchomp lv X, 1/3.75 Common Group Classic, otherwise Rare. Full Details are here https://github.com/Pepper0ni/TTS-PTCG-Pack-Simulator/wiki/Celebrations-Classic-Collection-Groupings (n=9163)
+* Classic Slot: 1/18.25 Rarest Group Classic, 1/15.3 Rare Group Classic, 1/64 Garchomp lv X, 1/9.3 uncommon group classic, 1/6.25 common Group Classic, otherwise Rare. Full Details are here https://github.com/Pepper0ni/TTS-PTCG-Pack-Simulator/wiki/Celebrations-Classic-Collection-Groupings (n=9163)
 * 2 Rares
 
 ### Fusion Strike
@@ -579,9 +579,9 @@ Note that from here on White Code rate becomes 40%
 * 1 Reverse Holo
 * 5 Commons
 
-### Brilliant Stars (permilinary)
+### Brilliant Stars 
 * 3 Uncommons
-* Basic Energy slot: 1/9 chance of a VStar marker, otherwise Basic Energy. (n=36)
-* Rare Slot: 1/133.2 Alt Art V, 1/121 Gold, 1/102.5 Rainbow, 1/44.4 Full Art Poke, 1/63.4 Full Art Trainer, 1/133.3 Vmax, 1/63.4 VStar, 1/7.7 V, RWC Holo, otherwise Rare. (n=1332)
-* Reverse Slot: 1/102.5 TG Secret, 1/133 TG Trainer,1/102.5 TG VMax,1/102.5 TG V,1/11.78 TG Holo, 
+* Basic Energy slot: 1/10.7 chance of a VStar marker, otherwise Basic Energy. (n=118)
+* Rare Slot: 1/133.2 Alt Art V, 1/139 Gold, 1/68 Rainbow, 1/42.125 Full Art Poke, 1/84.25 Full Art Trainer, 1/77.6 Vmax, 1/67.9 VStar, 1/7.35 V, RWC Holo, otherwise Rare. (n=5982)
+* Reverse Slot: 1/221.5 TG Secret, 1/181.2 TG Trainer,1/186.3 TG VMax,1/113 TG V,1/18.75 TG Holo (n=5982)
 * 5 Commons
