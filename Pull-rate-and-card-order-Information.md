@@ -130,7 +130,7 @@ Source Key:
 
 ### EX FireRed & LeafGreen
 * 2 Uncommons
-* Rare Slot: 1/108 Secret Rare, 1/12 EX, RWC Holo, otherwise Rare. (source: Zorloth)
+* Rare Slot: 1/36 Secret Rare, 1/12 EX, RWC Holo, otherwise Rare. (source: Zorloth)
 * 1 Reverse Holo
 * 5 Commons
 
@@ -584,4 +584,11 @@ Note that from here on White Code rate becomes 40%
 * Basic Energy slot: 1/10.7 chance of a VStar marker, otherwise Basic Energy. (n=118)
 * Rare Slot: 1/133.2 Alt Art V, 1/139 Gold, 1/68 Rainbow, 1/42.125 Full Art Poke, 1/84.25 Full Art Trainer, 1/77.6 Vmax, 1/67.9 VStar, 1/7.35 V, RWC Holo, otherwise Rare. (n=5982)
 * Reverse Slot: 1/221.5 TG Secret, 1/181.2 TG Trainer,1/186.3 TG VMax,1/113 TG V,1/18.75 TG Holo (n=5982)
+* 5 Commons
+
+### Astral Brilliance
+* 3 Uncommons
+* Basic Energy slot: 1/10 chance of a VStar marker, otherwise Basic Energy. (n=80)
+* Rare Slot: 1/144.3 Alt Art V, 1/119.3 Gold, 1/81.8 Rainbow, 1/48.9 Full Art Poke, 1/73 Full Art Trainer, 1/179.2 Vmax, 1/37 VStar, 1/7.88 V, RWC Holo, otherwise Rare. (n=4151-12151)
+* Reverse Slot: 1/138.3 TG Secret, 1/101.25 TG Trainer,1/398 TG VMax,1/45 TG V,1/11.75 TG Holo,1/20.7 Radiant (n=1911-4071)
 * 5 Commons
