@@ -589,6 +589,6 @@ Note that from here on White Code rate becomes 40%
 ### Astral Brilliance
 * 3 Uncommons
 * Basic Energy slot: 1/10 chance of a VStar marker, otherwise Basic Energy. (n=80)
-* Rare Slot: 1/144.3 Alt Art V, 1/119.3 Gold, 1/81.8 Rainbow, 1/48.9 Full Art Poke, 1/73 Full Art Trainer, 1/179.2 Vmax, 1/37 VStar, 1/7.88 V, RWC Holo, otherwise Rare. (n=4151-12151)
-* Reverse Slot: 1/138.3 TG Secret, 1/101.25 TG Trainer,1/398 TG VMax,1/45 TG V,1/11.75 TG Holo,1/20.7 Radiant (n=1911-4071)
+* Rare Slot: 1/145.7 Alt Art V, 1/117.3 Gold, 1/80.4 Rainbow, 1/51 Full Art Poke, 1/72.8 Full Art Trainer, 1/167.8 Vmax, 1/37.9 VStar, 1/7.91 V, RWC Holo, otherwise Rare. (n=5203-13203)
+* Reverse Slot: 1/133.4 TG Secret, 1/108.3 TG Trainer,1/338.1 TG VMax,1/51.5 TG V,1/11.8 TG Holo,1/20.1 Radiant (n=2963-5123)
 * 5 Commons
