@@ -14,7 +14,7 @@ A note about Data. For many old packs my sources are old forums, blogs which als
 
 Source Key: 
 
-**BotP**: "Back of the Pack". Wizards Packs had stated a 1/3 rate for "premium pulls" on the back of pants, equivalent to a modern White Code. Based on how later packs work, it is likely the combined Holo and other rarity rate.
+**BotP**: "Back of the Pack". Wizards Packs had stated a 1/3 rate for "premium pulls" on the back of packs, equivalent to a modern White Code. Based on how later packs work, it is likely the combined Holo and other rarity rate.
 
 **RWC**: Remaining White Codes. Means that the chance of a Holo is coded as the remaining white code chance after all other rarities have been rolled. This is used to avoid error-prone math and because the White Code rate is a known constant while other rarities are not.
 
@@ -582,13 +582,20 @@ Note that from here on White Code rate becomes 40%
 ### Brilliant Stars 
 * 3 Uncommons
 * Basic Energy slot: 1/10.7 chance of a VStar marker, otherwise Basic Energy. (n=118)
-* Rare Slot: 1/133.2 Alt Art V, 1/139 Gold, 1/68 Rainbow, 1/42.125 Full Art Poke, 1/84.25 Full Art Trainer, 1/77.6 Vmax, 1/67.9 VStar, 1/7.35 V, RWC Holo, otherwise Rare. (n=5982)
-* Reverse Slot: 1/221.5 TG Secret, 1/181.2 TG Trainer,1/186.3 TG VMax,1/113 TG V,1/18.75 TG Holo (n=5982)
+* Rare Slot: 1/154 Alt Art V, 1/141.125 Gold, 1/69.1 Rainbow, 1/43.4 Full Art Poke, 1/82.6 Full Art Trainer, 1/78.7 Vmax, 1/67 VStar, 1/7.4 V, RWC Holo, otherwise Rare. (n=6774)
+* Reverse Slot: 1/221.5 TG Secret, 1/181.2 TG Trainer,1/186.3 TG VMax,1/113 TG V,1/17.5 TG Holo (n=6774-5982)
 * 5 Commons
 
 ### Astral Brilliance
 * 3 Uncommons
 * Basic Energy slot: 1/10 chance of a VStar marker, otherwise Basic Energy. (n=80)
-* Rare Slot: 1/145.7 Alt Art V, 1/117.3 Gold, 1/80.4 Rainbow, 1/51 Full Art Poke, 1/72.8 Full Art Trainer, 1/167.8 Vmax, 1/37.9 VStar, 1/7.91 V, RWC Holo, otherwise Rare. (n=5203-13203)
-* Reverse Slot: 1/133.4 TG Secret, 1/108.3 TG Trainer,1/338.1 TG VMax,1/51.5 TG V,1/11.8 TG Holo,1/20.1 Radiant (n=2963-5123)
+* Rare Slot: 1/146.8 Alt Art V, 1/118.2 Gold, 1/80.17 Rainbow, 1/51.1 Full Art Poke, 1/73 Full Art Trainer, 1/160.9 Vmax, 1/38.2 VStar, 1/7.91 V, RWC Holo, otherwise Rare. (n=5311-13311)
+* Reverse Slot: 1/132.6 TG Secret, 1/108.4 TG Trainer,1/315 TG VMax,1/52.5 TG V,1/11.8 TG Holo,1/20 Radiant (n=3071-5231)
+* 5 Commons
+
+### Pokemon Go
+* 3 Uncommons
+* Basic Energy slot: 1/8.75 chance of a VStar marker, otherwise Basic Energy. (n=351)
+* Rare Slot: 1/123.1 Alt Art V, 1/86.5 Gold, 1/45 Rainbow, 1/24.3 Full Art Poke, 1/226.8 Full Art Trainer, 1/54 Vmax, 1/33.8 VStar, 1/6.24 V, otherwise Holo. (n=2268-3202)
+* Reverse Slot:1/28.44 Ditto, 1/19.88 Radiant (n=768-3202)
 * 5 Commons
