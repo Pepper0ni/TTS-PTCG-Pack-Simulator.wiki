@@ -595,7 +595,7 @@ Note that from here on White Code rate becomes 40%
 
 ### Pokemon Go
 * 3 Uncommons
-* Basic Energy slot: 1/8.75 chance of a VStar marker, otherwise Basic Energy. (n=351)
-* Rare Slot: 1/123.1 Alt Art V, 1/86.5 Gold, 1/45 Rainbow, 1/24.3 Full Art Poke, 1/226.8 Full Art Trainer, 1/54 Vmax, 1/33.8 VStar, 1/6.24 V, otherwise Holo. (n=2268-3202)
-* Reverse Slot:1/28.44 Ditto, 1/19.88 Radiant (n=768-3202)
+* Basic Energy slot: 1/9 chance of a VStar marker, otherwise Basic Energy. (n=385)
+* Rare Slot: 1/128.8 Alt Art V, 1/88.9 Gold, 1/46.1 Rainbow, 1/25.24 Full Art Poke, 1/233.5 Full Art Trainer, 1/55 Vmax, 1/30.8 VStar, 1/6.24 V, otherwise Holo. (n=2802-3736)
+* Reverse Slot:1/30.27 Ditto, 1/101 Radiant Charizard, 1/24.4 Other Radiant (n=1302-3736)
 * 5 Commons
