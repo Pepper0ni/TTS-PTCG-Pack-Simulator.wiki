@@ -2,8 +2,6 @@ Card order is arranged where the top of the pack is the first option assuming th
 
 Unless specified otherwise, A Reverse Holo can be any Common, Uncommon, Rare Or Rare Holo in the set except a basic energy.
 
-I do not currently have Data on POP packs, so they are unimplemented.
-
 Where I have only a range of pull rates to work with, I either guess the position in the range using the number of cards in the slot if the range covers multiple sets, or otherwise just use the most generous realistic rate given the data presented to make drafts more interesting. 
 
 A note about "White Codes". "White Code" is a modern term for any pack which contains something other than a basic rare in the rare slot (or equivalent in packs where foils replace commons). All normal packs up to and including gen 7^ seem to have a 33% White Code rate, while gen 8 Packs have a 40% White Code rate. This consistent total rate was proven based on where I could get reliable data with Holos included and is often used to calculate Holo rate where it is not stated in sources (which is *very* common with modern sets). Data used to determine this can be found in the data spreadsheet with the exception of some gen 3-4 basic energy data, which I didn't bother saving.
@@ -134,6 +132,10 @@ Source Key:
 * 1 Reverse Holo
 * 5 Commons
 
+### POP Series 1
+* 19.7% chance of an Uncommon, otherwise Common. (n=132)
+* 11.3% chance of a Rare, 11.3% chance of a Uncommon, otherwise a Common. A pack cannot contain 2 Uncommons. Ex's are included among the Rares. (n=132)
+
 ### EX Team Rocket returns
 * 2 Uncommons
 * Rare Slot: 1/108 Secret Rare, 1/72 Gold Star, 1/12 EX, RWC Holo, otherwise Rare. (source: Zorloth)
@@ -151,6 +153,10 @@ Source Key:
 * Rare Slot: 1/12 EX, RWC Holo, otherwise Rare. (Assumed continuation of before)
 * Reverse slot: 1/3 Reverse Holo Basic Energy, otherwise Reverse Holo (n=36)
 * 5 Commons
+
+### POP Series 2
+* 14.6% chance of an Uncommon, otherwise Common.(n=130)
+* 12.3% chance of a Rare, 16.9% chance of a Uncommon, otherwise a Common. A pack cannot contain 2 Uncommons. Ex's are included among the Rares.(n=130)
 
 ### EX Unseen Forces
 * 2 Uncommons
@@ -170,11 +176,20 @@ Source Key:
 * 1 Reverse Holo
 * 5 Commons
 
+### POP Series 3
+* 10.17% chance of a Rare, 10.1% chance of an Uncommon, otherwise Common. I did not see Hooh ex pulled, but based on the other packs and low sample size I assume it's included among the Rares.(n=167)
+* 20.95% chance of a Uncommon, otherwise a Common. A pack cannot contain 2 Uncommons.(n=167)
+
 ### EX Holon Phantoms
 * 2 Uncommons
 * Rare Slot: 1/72 Gold Star, 1/36 EX, RWC Holo, otherwise Rare. (source: Flipside, assumed range position)
 * Reverse slot: 1/3 Reverse Holo Basic Energy, otherwise Reverse Holo (n=36)
 * 5 Commons
+
+### POP Series 4
+* 19.1% chance of an Uncommon, otherwise Common.(n=162)
+* 9.8% chance of a Rare, 12.35% chance of a Uncommon, otherwise a Common. A pack cannot contain 2 Uncommons.
+Ex's are included among the Rares.(n=162)
 
 ### EX Crystal Guardians
 * 2 Uncommons
@@ -193,6 +208,10 @@ Source Key:
 * Rare Slot: 1/36 Gold Star(1/36 to 1/72 range), 1/8 EX(1/8 to 1/12 range), RWC Holo, otherwise Rare. (source: Flipside)
 * 1 Reverse Holo
 * 5 Commons
+
+### POP Series 5
+* 16% chance of an Uncommon, otherwise Common.(n=488)
+* 11.25% chance of a Rare, 16.5% chance of a Uncommon, otherwise a Common. A pack cannot contain 2 Uncommons. Gold stars are included among the Rares.(n=488)
 
 ### Diamond and Pearl
 * 3 Uncommons
