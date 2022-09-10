@@ -225,11 +225,16 @@ Ex's are included among the Rares.(n=162)
 * 1 Reverse Holo
 * 5 Commons
 
+### POP Series 6
+* 13.5% chance of an Uncommon, otherwise Common.(n=96)
+* 1 Rare
+
 ### Secret Wonders, Great Encounters and Majestic Dawn
 * 3 Uncommons
 * Rare Slot: 1/36 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
 * 1 Reverse Holo
 * 5 Commons
+
 
 ### Legends Awakened
 * 3 Uncommons
