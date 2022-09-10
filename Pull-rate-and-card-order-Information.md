@@ -229,12 +229,21 @@ Ex's are included among the Rares.(n=162)
 * 13.5% chance of an Uncommon, otherwise Common.(n=96)
 * 1 Rare
 
-### Secret Wonders, Great Encounters and Majestic Dawn
+### Secret Wonders and Great Encounters
 * 3 Uncommons
 * Rare Slot: 1/36 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
 * 1 Reverse Holo
 * 5 Commons
 
+### POP Series 7
+* 22.1% chance of an Uncommon, otherwise Common.(n=95)
+* 5.2% chance of a Rare, 10.5% chance of a Uncommon, otherwise a Common. A pack cannot contain 2 Uncommons.(n=95)
+
+### Majestic Dawn
+* 3 Uncommons
+* Rare Slot: 1/36 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
+* 1 Reverse Holo
+* 5 Commons
 
 ### Legends Awakened
 * 3 Uncommons
@@ -242,11 +251,21 @@ Ex's are included among the Rares.(n=162)
 * 1 Reverse Holo
 * 5 Commons
 
+### POP Series 8
+* 1 Basic Energy
+* 1/5 Rare, 29.5% chance of a Uncommon, otherwise a Common.(n=136)
+* 1 Common.
+
 ### Stormfront and Platinum
 * 3 Uncommons
 * Rare Slot: 1/36 Secret Rare, 1/12 Lv.X(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
 * Reverse Slot: 1/36 Shiny, otherwise Reverse Holo
 * 5 Commons
+
+### POP Series 9
+* 1 Basic Energy
+* 1/8 Rare, 32% chance of a Uncommon, otherwise a Common.(n=103)
+* 1 Common.
 
 ### Rising Rivals
 * 3 Uncommons
@@ -622,4 +641,11 @@ Note that from here on White Code rate becomes 40%
 * Basic Energy slot: 1/9 chance of a VStar marker, otherwise Basic Energy. (n=385)
 * Rare Slot: 1/128.8 Alt Art V, 1/88.9 Gold, 1/46.1 Rainbow, 1/25.24 Full Art Poke, 1/233.5 Full Art Trainer, 1/55 Vmax, 1/30.8 VStar, 1/6.24 V, otherwise Holo. (n=2802-3736)
 * Reverse Slot:1/30.27 Ditto, 1/101 Radiant Charizard, 1/24.4 Other Radiant (n=1302-3736)
+* 5 Commons
+
+### Lost Origin
+* 3 Uncommons
+* Basic Energy slot: 1/9 chance of a VStar marker, otherwise Basic Energy. (n=73)
+* Rare Slot: 1/457.5 Alt Art V, 1/112.8 Gold, 1/67 Rainbow, 1/45.25 Full Art Poke, 1/80.7 Full Art Trainer, 1/152.5 Vmax, 1/24 VStar, 1/8.3 V, RWC Holo, otherwise Rare. (n=8236)
+* Reverse Slot: 1/114.4 TG Secret, 1/85 TG Trainer,1/155.3 TG VMax,1/72.25 TG V,1/11.7 TG Holo,1/19.5 Radiant (n=8236)
 * 5 Commons
