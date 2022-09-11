@@ -646,6 +646,6 @@ Note that from here on White Code rate becomes 40%
 ### Lost Origin
 * 3 Uncommons
 * Basic Energy slot: 1/9 chance of a VStar marker, otherwise Basic Energy. (n=73)
-* Rare Slot: 1/457.5 Alt Art V, 1/112.8 Gold, 1/67 Rainbow, 1/45.25 Full Art Poke, 1/80.7 Full Art Trainer, 1/152.5 Vmax, 1/24 VStar, 1/8.3 V, RWC Holo, otherwise Rare. (n=8236)
-* Reverse Slot: 1/114.4 TG Secret, 1/85 TG Trainer,1/155.3 TG VMax,1/72.25 TG V,1/11.7 TG Holo,1/19.5 Radiant (n=8236)
+* Rare Slot: 1/506 Alt Art V, 1/109.8 Gold, 1/66.1 Rainbow, 1/54.4 Full Art Poke, 1/80.2 Full Art Trainer, 1/163.9 Vmax, 1/24.4 VStar, 1/8.36 V, RWC Holo, otherwise Rare. (n=11639)
+* Reverse Slot: 1/120.25 TG Secret, 1/89.1 TG Trainer,1/141.7 TG VMax,1/74.4 TG V,1/11.75 TG Holo,1/20.2 Radiant (n=11639-10343)
 * 5 Commons
