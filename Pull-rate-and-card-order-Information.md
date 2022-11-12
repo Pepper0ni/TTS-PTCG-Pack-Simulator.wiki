@@ -646,6 +646,13 @@ Note that from here on White Code rate becomes 40%
 ### Lost Origin
 * 3 Uncommons
 * Basic Energy slot: 1/10.4 chance of a VStar marker, otherwise Basic Energy. (n=281)
-* Rare Slot: 1/506 Alt Art V, 1/112 Gold, 1/67 Rainbow, 1/28.8 Full Art, 1/164.25 Vmax, 1/24.3 VStar, 1/8.3 V, RWC Holo, otherwise Rare. (n=12649)
-* Reverse Slot: 1/122 TG Secret, 1/55.3 TG Supporter or VMax, 1/73.2 TG V,1/11.79 TG Holo,1/20.5 Radiant (n=12649-11353)
+* Rare Slot: 1/251.6 Alt Art V, 1/118.4 Gold, 1/71.45 Rainbow, 1/29.2 Full Art, 1/158.5 Vmax, 1/25.1 VStar, 1/8.5 V, RWC Holo, otherwise Rare. (n=27589-36229)
+* Reverse Slot: 1/122.3 TG Secret, 1/56 TG Supporter or VMax, 1/73.23 TG V, 1/11.88 TG Holo, 1/20.1 Radiant (n=26293-36229)
+* 5 Commons
+
+### Silver Tempest
+* 3 Uncommons
+* Basic Energy slot: ??? chance of a VStar marker, otherwise Basic Energy.
+* Rare Slot: 1/157 Alt Art V, 1/91 Gold, 1/89.24 Rainbow, 1/28.8 Full Art poke, 1/101.4 Full Art Trainer, 1/144 Vmax, 1/33.3 VStar, 1/8 V, RWC Holo, otherwise Rare. (n=4462-9424)
+* Reverse Slot: 1/126.64 TG Secret, 1/77.2 TG Supporter, 1/158.3 TG VMax, 1/81.2 TG V, 1/12.1 TG Holo, 1/21 Radiant (n=3166-4462)
 * 5 Commons
