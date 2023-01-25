@@ -624,35 +624,42 @@ Note that from here on White Code rate becomes 40%
 
 ### Brilliant Stars 
 * 3 Uncommons
-* Basic Energy slot: 1/10.4 chance of a VStar marker, otherwise Basic Energy. (n=281)
+* Basic Energy slot: 1/10.3 chance of a VStar marker, otherwise Basic Energy. (n=1348)
 * Rare Slot: 1/144 Alt Art V, 1/133.3 Gold, 1/68.2 Rainbow, 1/28.45 Full Art, 1/82 Vmax, 1/58.4 VStar, 1/7 V, RWC Holo, otherwise Rare. (n=8934)
 * Reverse Slot: 1/221.5 TG Secret,1/92 TG Supporter or VMax,1/112.8 TG V,1/17.5 TG Holo (n=6774-5982)
 * 5 Commons
 
 ### Astral Brilliance
 * 3 Uncommons
-* Basic Energy slot: 1/10.4 chance of a VStar marker, otherwise Basic Energy. (n=281)
+* Basic Energy slot: 1/10.3 chance of a VStar marker, otherwise Basic Energy. (n=1348)
 * Rare Slot: 1/147 Alt Art V, 1/115.4 Gold, 1/77.5 Rainbow, 1/30.2 Full Art, 1/169.3 Vmax, 1/38 VStar, 1/8 V, RWC Holo, otherwise Rare. (n=6941-15581)
-* Reverse Slot: 1/136 TG Secret, 1/78.4 TG Supporter or VMax,1/55.6 TG V,1/11.9 TG Holo,1/21 Radiant (n=4781-6941)
+* Reverse Slot: 1/136 TG Secret, 1/78.4 TG Supporter or VMax,1/55.6 TG V,1/11.9 TG Holo,1/21 Radiant, otherwise Reverse Holo (n=4781-6941)
 * 5 Commons
 
 ### Pokemon Go
 * 3 Uncommons
-* Basic Energy slot: 1/9 chance of a VStar marker, otherwise Basic Energy. (n=385)
+* Basic Energy slot: 1/10.3 chance of a VStar marker, otherwise Basic Energy. (n=1348)
 * Rare Slot: 1/128.8 Alt Art V, 1/88.9 Gold, 1/46.1 Rainbow, 1/25.24 Full Art Poke, 1/233.5 Full Art Trainer, 1/55 Vmax, 1/30.8 VStar, 1/6.24 V, otherwise Holo. (n=2802-3736)
-* Reverse Slot:1/30.27 Ditto, 1/101 Radiant Charizard, 1/24.4 Other Radiant (n=1302-3736)
+* Reverse Slot:1/30.27 Ditto, 1/101 Radiant Charizard, 1/24.4 Other Radiant, otherwise Reverse Holo (n=1302-3736)
 * 5 Commons
 
 ### Lost Origin
 * 3 Uncommons
-* Basic Energy slot: 1/10.4 chance of a VStar marker, otherwise Basic Energy. (n=281)
+* Basic Energy slot: 1/10.3 chance of a VStar marker, otherwise Basic Energy. (n=1348)
 * Rare Slot: 1/251.6 Alt Art V, 1/118.4 Gold, 1/71.45 Rainbow, 1/29.2 Full Art, 1/158.5 Vmax, 1/25.1 VStar, 1/8.5 V, RWC Holo, otherwise Rare. (n=27589-36229)
-* Reverse Slot: 1/122.3 TG Secret, 1/56 TG Supporter or VMax, 1/73.23 TG V, 1/11.88 TG Holo, 1/20.1 Radiant (n=26293-36229)
+* Reverse Slot: 1/122.3 TG Secret, 1/56 TG Supporter or VMax, 1/73.23 TG V, 1/11.88 TG Holo, 1/20.1 Radiant, otherwise Reverse Holo (n=26293-36229)
 * 5 Commons
 
 ### Silver Tempest
 * 3 Uncommons
-* Basic Energy slot: ??? chance of a VStar marker, otherwise Basic Energy.
-* Rare Slot: 1/157 Alt Art V, 1/91 Gold, 1/89.24 Rainbow, 1/28.8 Full Art poke, 1/101.4 Full Art Trainer, 1/144 Vmax, 1/33.3 VStar, 1/8 V, RWC Holo, otherwise Rare. (n=4462-9424)
-* Reverse Slot: 1/126.64 TG Secret, 1/77.2 TG Supporter, 1/158.3 TG VMax, 1/81.2 TG V, 1/12.1 TG Holo, 1/21 Radiant (n=3166-4462)
+* Basic Energy slot: 1/10.3 chance of a VStar marker, otherwise Basic Energy. (n=1348)
+* Rare Slot: 1/160.7 Alt Art V, 1/101.1 Gold, 1/83 Rainbow, 1/39 Full Art poke, 1/105 Full Art Trainer, 1/142 Vmax, 1/33.1 VStar, 1/8.43 V, RWC Holo, otherwise Rare. (n=4544-17930)
+* Reverse Slot: 1/114.6 TG Secret, 1/75.5 TG Supporter, 1/146.66 TG VMax, 1/83.2 TG V, 1/12.1 TG Holo, 1/21.6 Radiant, otherwise Reverse Holo (n=3166-12968)
+* 5 Commons
+
+### Crown Zenith
+* 3 Uncommons
+* Basic Energy slot: 1/10.3 chance of a VStar marker, otherwise Basic Energy. (n=1348)
+* Rare Slot: 1/109.4 Secret Pikachu, 1/42.15 textured energy, 1/63.4 Full Art Trainer, 1/39.88 Vmax, 1/26.66 VStar, 1/8.32 V, 1/5.94 Holo, otherwise Rare. (n=1249-14120)
+* Reverse Slot: 1/122.78 GG Secret, 1/34 GG Supporter, 1/101 GG VMax, 1/34 GG Vstar, 1/32.1 GG V, 1/4.62 GG Holo, 1/25.36 reverse energy, radiant 1/25.1, otherwise Reverse Holo (n=634-14120)
 * 5 Commons
