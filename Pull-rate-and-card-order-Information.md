@@ -316,7 +316,7 @@ Ex's are included among the Rares.(n=162)
 * 5 Commons, with a 1/2.545(n=56) of a random common being replaced with a basic energy (n=36)
 
 ### Emerging Powers
-* 3 Uncommons
+* 3 Uncommons. Chatter from around this time was that Pokemon catcher was shortprinted as low as 1 per box, but I would need data to confirm.
 * Rare Slot: 1/36 Ultra Rare, RWC Holo, otherwise Rare. (source: Flipside)
 * 1 Reverse Holo
 * 5 Commons
@@ -663,3 +663,11 @@ Note that from here on White Code rate becomes 40%
 * Rare Slot: 1/109.4 Secret Pikachu, 1/42.15 textured energy, 1/63.4 Full Art Trainer, 1/39.88 Vmax, 1/26.66 VStar, 1/8.32 V, 1/5.94 Holo, otherwise Rare. (n=1249-14120)
 * Reverse Slot: 1/122.78 GG Secret, 1/34 GG Supporter, 1/101 GG VMax, 1/34 GG Vstar, 1/32.1 GG V, 1/4.62 GG Holo, 1/25.36 reverse energy, radiant 1/25.1, otherwise Reverse Holo (n=634-14120)
 * 5 Commons
+
+### Scarlet & Violet
+* Basic Energy
+* Rare Slot: 1/15 Ultra Rare, 1/7.35 Double Rare, otherwise Rare (n=22019)
+* IR Slot: 1/53.5 Hyper Rare, 1/30.8 Special Illustration Rare, 1/13 Illustration Rare, otherwise reverse Holo (n=22019)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
