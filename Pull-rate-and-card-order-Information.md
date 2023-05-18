@@ -629,7 +629,7 @@ Note that from here on White Code rate becomes 40%
 * Reverse Slot: 1/221.5 TG Secret,1/92 TG Supporter or VMax,1/112.8 TG V,1/17.5 TG Holo (n=6774-5982)
 * 5 Commons
 
-### Astral Brilliance
+### Astral Radiance
 * 3 Uncommons
 * Basic Energy slot: 1/10.3 chance of a VStar marker, otherwise Basic Energy. (n=1348)
 * Rare Slot: 1/147 Alt Art V, 1/115.4 Gold, 1/77.5 Rainbow, 1/30.2 Full Art, 1/169.3 Vmax, 1/38 VStar, 1/8 V, RWC Holo, otherwise Rare. (n=6941-15581)
