@@ -161,7 +161,7 @@ Source Key:
 ### EX Unseen Forces
 * 2 Uncommons
 * Rare Slot: 1/72 Gold Star, 1/12 EX(assumed range position), RWC Holo, otherwise Rare. (source: Flipside)
-* 1 Reverse Holo
+* Reverse Slot: 1/5 Unown, otherwise Reverse
 * 5 Commons
 
 ### EX Delta Species
@@ -667,7 +667,15 @@ Note that from here on White Code rate becomes 40%
 ### Scarlet & Violet
 * Basic Energy
 * Rare Slot: 1/15 Ultra Rare, 1/7.35 Double Rare, otherwise Rare (n=22019)
-* IR Slot: 1/53.5 Hyper Rare, 1/30.8 Special Illustration Rare, 1/13 Illustration Rare, otherwise reverse Holo (n=22019)
+* IR Slot: 1/53.5 Hyper Rare, 1/30.8 Special Illustration Rare, 1/13 Illustration Rare, otherwise Reverse Holo (n=22019)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
+
+### Paldea Evolved
+* Basic Energy
+* Rare Slot: 1/23.15 Ultra Rare Mons, 1/43.44 Ultra Rare Supporter, 1/7.365 Double Rare, otherwise Rare (n=15811-19456)
+* IR Slot: 1/52.84 Hyper Rare, 1/31.2 Special Illustration Rare, 1/13.39 Illustration Rare, otherwise Reverse Holo (n=24456)
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
