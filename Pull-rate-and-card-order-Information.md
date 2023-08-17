@@ -679,3 +679,11 @@ Note that from here on White Code rate becomes 40%
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
+
+### Obsidion Flames
+* Basic Energy
+* Rare Slot: 1/22.68 Ultra Rare Mons, 1/47.45 Ultra Rare Supporter, 1/7.42 Double Rare, otherwise Rare (n=8779-16779)
+* IR Slot: 1/51.37 Hyper Rare, 1/32.12 Special Illustration Rare, 1/13.15 Illustration Rare, otherwise Reverse Holo (n=16779)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
