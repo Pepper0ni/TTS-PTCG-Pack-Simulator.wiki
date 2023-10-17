@@ -687,3 +687,12 @@ Note that from here on White Code rate becomes 40%
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
+
+### 151
+* Basic Energy Slot: 1/4.09 Holo basic energy, otherwise normal basic energy (n=4602)
+* Rare Slot: 1/20.8 Ultra Rare Mons, 1/95.68 Ultra Rare Supporter, 1/7.2 Double Rare, otherwise Rare (n=2392-5302)
+* IR Slot: 1/46.27 Hyper Rare, 1/31.73 Special Illustration Rare, 1/12.57 Illustration Rare, otherwise Reverse Holo (n=5302)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
+God packs replace the rare and BOTH reverse holo slots with a full starter evolution line of IRs with the SIR for the final member. The rate is unknown due to insufficient data but estimated to be 1/1000-1/2000
