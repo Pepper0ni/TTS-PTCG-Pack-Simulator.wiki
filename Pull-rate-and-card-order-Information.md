@@ -696,3 +696,12 @@ Note that from here on White Code rate becomes 40%
 * 3 Uncommons
 * 4 Commons
 God packs replace the rare and BOTH reverse holo slots with a full starter evolution line of IRs with the SIR for the final member. The rate is unknown due to insufficient data but estimated to be 1/1000-1/2000
+
+### Paradox Rift
+* Basic Energy
+* Rare Slot: 1/23.9 Ultra Rare Mons, 1/38.5 Ultra Rare Supporter, 1/6.46 Double Rare, otherwise Rare (n=7946-15946)
+* IR Slot: 1/79 Hyper Rare, 1/47.9 Special Illustration Rare, 1/12.92 Illustration Rare, otherwise Reverse Holo (n=15946)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
+You cannot get a DR or above from the main slot and a IR or above from the reverse slot at the same time. In other words, you can only get 1 "hit" per pack.
