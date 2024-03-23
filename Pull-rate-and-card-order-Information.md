@@ -695,6 +695,7 @@ Note that from here on White Code rate becomes 40%
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
+
 God packs replace the rare and BOTH reverse holo slots with a full starter evolution line of IRs with the SIR for the final member. The rate is unknown due to insufficient data but estimated to be 1/1000-1/2000
 
 ### Paradox Rift
@@ -704,4 +705,23 @@ God packs replace the rare and BOTH reverse holo slots with a full starter evolu
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
+
 You cannot get a DR or above from the main slot and a IR or above from the reverse slot at the same time. In other words, you can only get 1 "hit" per pack.
+
+### Paldean fates
+* Basic Energy
+* Rare Slot: 1/14 Ultra Rare, 1/6.7 Double Rare, otherwise Rare (n=4196)
+* IR Slot: 1/72.15 Hyper Rare, 1/53.2 Special Illustration Rare, 1/13.14 Illustration Rare, otherwise Reverse Holo (n=4196)
+* Shiny Slot: 1/12.91 Shiny UR, 1/3.97 Shiny, otherwise Reverse Holo (n=4196)
+* 3 Uncommons
+* 4 Commons
+
+You cannot get a DR or above from the main slot and a IR or above from the reverse slot at the same time.
+
+### Temporal Forces
+* Basic Energy
+* Rare Slot: 1/21.31 Ultra Rare Mons, 1/52.831 Ultra Rare Supporter, 1/5.945 Double Rare, otherwise Rare (n=3751-11751)
+* IR Slot: 1/138.9 Hyper Rare, 1/81.83 Special Illustration Rare, 1/13.14 Illustration Rare, otherwise Reverse Holo (n=11751)
+* ACE Slot: 1/19.62 ACE SPEC, otherwise Reverse holo (n=11751)
+* 3 Uncommons
+* 4 Commons
