@@ -725,3 +725,19 @@ You cannot get a DR or above from the main slot and a IR or above from the rever
 * ACE Slot: 1/19.62 ACE SPEC, otherwise Reverse holo (n=11751)
 * 3 Uncommons
 * 4 Commons
+
+### Twilight Masqurade
+* Basic Energy
+* Rare Slot: 1/14.95 Ultra Rare, 1/5.87 Double Rare, otherwise Rare (n=10376-17852)
+* IR Slot: 1/137.95 Hyper Rare, 1/78.78 Special Illustration Rare, 1/12.79 Illustration Rare, otherwise Reverse Holo (n=17852)
+* ACE Slot: 1/19.53 ACE SPEC, otherwise Reverse holo (n=17852)
+* 3 Uncommons
+* 4 Commons
+
+### Shrouded Fable
+* Basic Energy, chance to be reverse holo (noone collected the data for it)
+* Rare Slot: 1/25.43 Ultra Rare Mons, 1/33.25 Ultra Rare Supporter, 1/5.66 Double Rare, otherwise Rare (n=1608-4756)
+* IR Slot: 1/148.6 Hyper Rare, 1/73.1 Special Illustration Rare, 1/12.58 Illustration Rare, otherwise Reverse Holo (n=4756)
+* ACE Slot: 1/21 ACE SPEC, otherwise Reverse holo (n=4756)
+* 3 Uncommons
+* 4 Commons
