@@ -741,3 +741,11 @@ You cannot get a DR or above from the main slot and a IR or above from the rever
 * ACE Slot: 1/21 ACE SPEC, otherwise Reverse holo (n=4756)
 * 3 Uncommons
 * 4 Commons
+
+### Stellar Crown
+* Basic Energy
+* Rare Slot: 1/14.72 Ultra Rare, 1/5.92 Double Rare, otherwise Rare (n=10088-11088)
+* IR Slot: 1/139.65 Hyper Rare, 1/90.29 Special Illustration Rare, 1/12.96 Illustration Rare, otherwise Reverse Holo (n=10088-11088)
+* ACE Slot: 1/20/58 ACE SPEC, otherwise Reverse holo (n=10088)
+* 3 Uncommons
+* 4 Commons
