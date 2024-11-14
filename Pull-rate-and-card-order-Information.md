@@ -746,6 +746,14 @@ You cannot get a DR or above from the main slot and a IR or above from the rever
 * Basic Energy
 * Rare Slot: 1/14.72 Ultra Rare, 1/5.92 Double Rare, otherwise Rare (n=10088-11088)
 * IR Slot: 1/139.65 Hyper Rare, 1/90.29 Special Illustration Rare, 1/12.96 Illustration Rare, otherwise Reverse Holo (n=10088-11088)
-* ACE Slot: 1/20/58 ACE SPEC, otherwise Reverse holo (n=10088)
+* ACE Slot: 1/20.58 ACE SPEC, otherwise Reverse holo (n=10088)
+* 3 Uncommons
+* 4 Commons
+
+### Surging Sparks
+* Basic Energy
+* Rare Slot: 1/14.99 Ultra Rare, 1/5.89 Double Rare, otherwise Rare (n=10734-21076)
+* IR Slot: 1/161.62 Hyper Rare, 1/81.37 Special Illustration Rare, 1/13.04 Illustration Rare, otherwise Reverse Holo (n=21076)
+* ACE Slot: 1/20.12 ACE SPEC, otherwise Reverse holo (n=21076)
 * 3 Uncommons
 * 4 Commons
