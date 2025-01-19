@@ -757,3 +757,17 @@ You cannot get a DR or above from the main slot and a IR or above from the rever
 * ACE Slot: 1/20.12 ACE SPEC, otherwise Reverse holo (n=21076)
 * 3 Uncommons
 * 4 Commons
+
+### Prismatic Evolutions
+* Basic Energy, 1/7.9 chance to be reverse holo (n=5195)
+* Rare Slot: 1/14.6 Ultra Rare, 1/6.01 Double Rare, otherwise Rare (n=2465-5195)
+* IR Slot: 1/130.79 Hyper Rare, 1/74.6 Special Illustration Rare, 1/19.92 Master Ball Reverse, otherwise Reverse Holo (n=5195)
+* ACE Slot: 1/20.05 ACE SPEC, otherwise Reverse holo (n=4175) 
+* 3 Uncommons
+* 4 Commons
+
+Special notes:
+- There's a 1/3.08 chance (n=2465) chance of a Poke ball reverse in a pack. it will appear in the ace slot unless an ace spec exists, then it will appear in the IR slot. I have not confirmed in MB reverse and ACE SPECs can be in the same pack.
+- There's an estimated 1/1500-1/2000 chance of a demi-god pack where the Rare and IR contain 2 non-eeveelution SIRs and the ACE slot contains an eeveelution SIR. I have not confirmed which catagory Eevee ex is in.
+- There's an estimated 1/3000-1/5000 chance of a full god pack, where all the cards except the energy are replaced with a full set of 8 eeveelution SIRs, eevee ex SIR, and a master ball reverse holo standard eevee. The example I saw also had a reverse holo energy which may be consistent. 
+- There are reports of french packs having a ~1/10 chance to have a MB instead of ~1/20, however at this time I believe it to be a seperate issue with rarity batching and not a true difference, as 1 of my sources had an unusually high amount of golds and low amount of SIRs, and another had a crazy amount of SIRs and few golds. These seemed to cancel each other out, but the presence of so many outliers is a concern. higher sample size will be needed to confirm what's going on. I suspect batching to be tied together in the case of these 2 slots sue to earlier per box research showing a connection between them in early SVI boxes.
