@@ -770,4 +770,12 @@ Special notes:
 - There's a 1/3.02 chance (n=5599) chance of a Poke ball reverse in a pack. it will appear in the ace slot unless an ace spec exists, then it will appear in the IR slot. I have not confirmed in MB reverse and ACE SPECs can be in the same pack.
 - There's an estimated 1/1500 chance of a demi-god pack where the Rare and IR contain 2 non-eeveelution SIRs and the ACE slot contains an eeveelution SIR. I have not confirmed which catagory Eevee ex is in.
 - There's an estimated 1/3000-1/5000 chance of a full god pack, where all the cards except the energy are replaced with a full set of 8 eeveelution SIRs, eevee ex SIR, and a master ball reverse holo standard eevee. The example I saw also had a reverse holo energy which may be consistent. 
-- There are reports of french packs having a ~1/10 chance to have a MB instead of ~1/20, however at this time I believe it to be a seperate issue with rarity batching and not a true difference, as 1 of my sources had an unusually high amount of golds and low amount of SIRs, and another had a crazy amount of SIRs and few golds. These seemed to cancel each other out, but the presence of so many outliers is a concern. higher sample size will be needed to confirm what's going on. I suspect batching to be tied together in the case of these 2 slots sue to earlier per box research showing a connection between them in early SVI boxes.
+- There are reports of french packs having a ~1/10 chance to have a MB instead of ~1/20, however at this time I believe it to be a seperate issue with rarity batching and not a true difference, as 1 of my sources had an unusually high amount of golds and low amount of SIRs, and another had a crazy amount of SIRs and few golds. These seemed to cancel each other out, but the presence of so many outliers is a concern. higher sample size will be needed to confirm what's going on. I suspect batching to be tied together in the case of these 2 slots due to earlier per box research showing a connection between them in early SVI boxes.
+
+### Journey Together
+* Basic Energy
+* Rare Slot: 1/15.12 Ultra Rare, 1/4.88 Double Rare, otherwise Rare (n=16885)
+* IR Slot: 1/136.8 Hyper Rare, 1/84.5 Special Illustration Rare, 1/11.6 Illustration Rare, otherwise Reverse Holo (n=16885)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
