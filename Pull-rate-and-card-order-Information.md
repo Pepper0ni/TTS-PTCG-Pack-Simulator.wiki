@@ -779,3 +779,11 @@ Special notes:
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
+
+### Destined Rivals
+* Basic Energy
+* Rare Slot: 1/15.2 Ultra Rare, 1/4.96 Double Rare, otherwise Rare (n=15216-18816)
+* IR Slot: 1/144.07 Hyper Rare, 1/86.7 Special Illustration Rare, 1/11.64 Illustration Rare, otherwise Reverse Holo (n=18816)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
