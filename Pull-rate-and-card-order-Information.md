@@ -787,3 +787,20 @@ Special notes:
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
+
+### Black Bolt and White Flare
+* Basic Energy, 1/4.1 chance to be reverse holo (n=997)
+* Rare Slot: 1/15.35 Ultra Rare, 1/4.65 Double Rare, otherwise Rare (n=2691-6113)
+* IR Slot: 1/1222.6 BWR, 1/78.625 Special Illustration Rare, 1/6.0 Illustration Rare, otherwise Reverse Holo (n=6113)
+* Ball Reverse Slot: 1/21.3 Master Ball reverse, 1/3.13 Poke ball reverse, otherwise Reverse Holo (n=2691-6113)
+* 3 Uncommons
+* 4 Commons
+
+### Mega evolution (provisional)
+* Code Card
+* Basic Energy
+* Rare Slot: 1/12.0 Ultra Rare, 1/4.82 Double Rare, otherwise Rare (n=3105-7465)
+* IR Slot: 1/746.3 Mega Hyper Rare, 1/79.3 Special Illustration Rare, 1/9.24 Illustration Rare, otherwise Reverse Holo (n=7465)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
