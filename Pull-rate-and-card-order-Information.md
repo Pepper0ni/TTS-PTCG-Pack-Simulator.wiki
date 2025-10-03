@@ -796,11 +796,11 @@ Special notes:
 * 3 Uncommons
 * 4 Commons
 
-### Mega evolution (provisional)
+### Mega evolution
 * Code Card
 * Basic Energy
-* Rare Slot: 1/12.0 Ultra Rare, 1/4.82 Double Rare, otherwise Rare (n=3105-7465)
-* IR Slot: 1/746.3 Mega Hyper Rare, 1/79.3 Special Illustration Rare, 1/9.24 Illustration Rare, otherwise Reverse Holo (n=7465)
+* Rare Slot: 1/12.2 Ultra Rare, 1/4.82 Double Rare, otherwise Rare (n=9329-16844)
+* IR Slot: 1/935.77 Mega Hyper Rare, 1/84 Special Illustration Rare, 1/8.99 Illustration Rare, otherwise Reverse Holo (n=16844)
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
