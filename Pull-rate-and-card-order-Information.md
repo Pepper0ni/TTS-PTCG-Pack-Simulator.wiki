@@ -804,3 +804,12 @@ Special notes:
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
+
+### Phantasmal Flames
+* Code Card
+* Basic Energy
+* Rare Slot: 1/12.06 Ultra Rare, 1/4.75 Double Rare, otherwise Rare (n=10692-16502)
+* IR Slot: 1/1269 Mega Hyper Rare, 1/80.8 Special Illustration Rare, 1/8.92 Illustration Rare, otherwise Reverse Holo (n=16502)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
