@@ -813,3 +813,16 @@ Special notes:
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
+
+### Ascended Heroes
+* Code Card
+* Basic Energy: 1/6.82 to be holo (n=491)
+* Rare Slot: 1/24.7 Mega Attack Rare, 1/16.37 Ultra Rare, 1/4.88 Double Rare, otherwise Rare (n=3206-3882)
+IRs SIRs and possibly MHRs can appear in either reverse slot with an apparent bias towards the Type slot (more data needed, especially for higher rarities). I do not yet know if this means you can get 2 IRs in 1 pack. It is however possible to get the same mon in reverse in both the Ball and Type reverse slots, and reverse trainers can only appear in the Type reverse slot.
+* Either Reverse Slot: MHR = 1/576, SIR = 1/82.53, IR = 1/8.7  (n=3882)
+* Ball Reverse Slot: One of the Either Reverse Slot cards, otherwise Ball Reverse.
+* Type Reverse Slot: One of the Either Reverse Slot cards, otherwise Type Reverse or Trainer Reverse.
+* 3 Uncommons
+* 4 Commons
+
+God packs replace the entire pack with 3 MARs and 7 SIRs, and data is currently insufficient for pull rates.
