@@ -825,7 +825,7 @@ IRs SIRs and can appear in either reverse slot with a possible bias towards the 
 * 3 Uncommons
 * 4 Commons
 
-God packs replace the entire pack with 3 MARs and 7 SIRs, with odds of 1/1971.25 (n=19214).
+God packs replace the entire pack with 3 MARs and 7 SIRs, with odds of 1/2401.25 (n=19214).
 
 ### Perfect Order
 * Code Card
