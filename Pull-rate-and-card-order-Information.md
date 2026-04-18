@@ -817,12 +817,21 @@ Special notes:
 ### Ascended Heroes
 * Code Card
 * Basic Energy: 1/6.509 to be holo (n=1380)
-* Rare Slot: 1/33.23 Mega Attack Rare, 1/18.09 Ultra Rare, 1/5.07 Double Rare, otherwise Rare (n=8100-12741)
-IRs SIRs and can appear in either reverse slot with a possible bias towards the Type slot (arounf 10% difference seen, n=1433). I do not yet know if this means you can get 2 IRs in 1 pack. It is however possible to get the same mon in reverse in both the Ball and Type reverse slots, and reverse trainers can only appear in the Type reverse slot.
-* Either Reverse Slot:SIR = 1/84.4, IR = 1/8.775  (n=12741)
+* Rare Slot: 1/33.86 Mega Attack Rare, 1/18.57 Ultra Rare, 1/5.05 Double Rare, otherwise Rare (n=8100-19214)
+IRs SIRs and can appear in either reverse slot with a possible bias towards the Type slot (arounf 10% difference seen, n=1433). It is possible to get the same mon in reverse in both the Ball and Type reverse slots, and reverse trainers can only appear in the Type reverse slot.
+* Either Reverse Slot:SIR = 1/86.22, IR = 1/8.82  (n=19214)
 * Ball Reverse Slot: One of the Either Reverse Slot cards, otherwise Ball Reverse.
-* Type Reverse Slot: One of the Either Reverse Slot cards, otherwise  MHR = 1/923.26, otherwise Type Reverse or Trainer Reverse (n=12741).
+* Type Reverse Slot: One of the Either Reverse Slot cards, otherwise  MHR = 1/1022.02, otherwise Type Reverse or Trainer Reverse (n=19214).
 * 3 Uncommons
 * 4 Commons
 
-God packs replace the entire pack with 3 MARs and 7 SIRs, with best known odds of around 1/2550 (n=12741).
+God packs replace the entire pack with 3 MARs and 7 SIRs, with odds of 1/1971.25 (n=19214).
+
+### Perfect Order
+* Code Card
+* Basic Energy
+* Rare Slot: 1/11.5 Ultra Rare, 1/4.78 Double Rare, otherwise Rare (n=5846-7885)
+* IR Slot: 1/1971.25 Mega Hyper Rare, 1/78.06 Special Illustration Rare, 1/8.81 Illustration Rare, otherwise Reverse Holo (n=7885)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
