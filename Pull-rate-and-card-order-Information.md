@@ -37,7 +37,7 @@ This consistent total rate was proven based on where I could get reliable data w
 
 ### Team Rocket
 * 3 Uncommons
-* Rare Slot: 1/54 Secret Rare, RWC Holo, otherwise Rare. (Sources vary wildly from 1/54 to 1/108)
+* Rare Slot: 1/3 Holo, otherwise Rare. (Dark Riachu has the same rate as any other holo according to old WotC chat logs)
 * 7 Commons
 
 ### Gym Heroes and Gym Challenge
