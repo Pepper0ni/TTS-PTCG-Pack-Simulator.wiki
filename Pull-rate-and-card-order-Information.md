@@ -839,8 +839,17 @@ God packs replace the entire pack with 3 MARs and 7 SIRs, with odds of 1/2401.25
 ### Chaos Rising
 * Code Card
 * Basic Energy
-* Rare Slot: 1/11.61 Ultra Rare, 1/4.76 Double Rare, otherwise Rare (n=5880-9433)
-* IR Slot: 1/1572.16 Mega Hyper Rare, 1/87.34 Special Illustration Rare, 1/8.82 Illustration Rare, otherwise Reverse Holo (n=9433)
+* Rare Slot: 1/11.82 Ultra Rare, 1/4.86 Double Rare, otherwise Rare (n=14380-17933)
+* IR Slot: 1/1236.76 Mega Hyper Rare, 1/85.05 Special Illustration Rare, 1/9.08 Illustration Rare, otherwise Reverse Holo (n=17933)
+* 1 Reverse Holo
+* 3 Uncommons
+* 4 Commons
+
+### Pitch Black
+* Code Card
+* Basic Energy
+* Rare Slot: 1/12.27 Ultra Rare, 1/4.76 Double Rare, otherwise Rare (n=5311-8751)
+* IR Slot: 1/1093.9 Mega Hyper Rare, 1/78.84 Special Illustration Rare, 1/9 Illustration Rare, otherwise Reverse Holo (n=8751)
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
