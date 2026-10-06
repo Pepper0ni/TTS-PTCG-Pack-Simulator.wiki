@@ -848,8 +848,20 @@ God packs replace the entire pack with 3 MARs and 7 SIRs, with odds of 1/2401.25
 ### Pitch Black
 * Code Card
 * Basic Energy
-* Rare Slot: 1/12.27 Ultra Rare, 1/4.76 Double Rare, otherwise Rare (n=5311-8751)
-* IR Slot: 1/1093.9 Mega Hyper Rare, 1/78.84 Special Illustration Rare, 1/9 Illustration Rare, otherwise Reverse Holo (n=8751)
+* Rare Slot: 1/12.2 Ultra Rare, 1/4.76 Double Rare, otherwise Rare (n=9635-13075)
+* IR Slot: 1/1089.5 Mega Hyper Rare, 1/79.24 Special Illustration Rare, 1/9 Illustration Rare, otherwise Reverse Holo (n=13075)
 * 1 Reverse Holo
 * 3 Uncommons
 * 4 Commons
+
+### Celebration 30th
+* Code Card
+* Basic Energy
+* Pikachu Rare
+* Rare Slot: 1/??? RGB mew, 1/98.3 Future Rare, 1/18.95 SIR, 1/4.25 Double Rare, otherwise Rare (n=10671-17686)
+* IR Slot: 1/9.76 Classic Collection, 1/5.11 Illustration Rare, otherwise Common (n=17686)
+* 2 Commons
+
+Commons have a perculiar arrangement in that certain ones only appear in some slots, but those slots can be pushed. full details to be wiritten up.
+Unlike CEL25, all classic collection cards seem to have the same rarity.
+RGB is really rare, 2 were pulled in the 17686 sample, and pull rates cannot be determined with this sample size. Rumors suggest it may be 1/20000 per card so ~1/6700 for the slot.
